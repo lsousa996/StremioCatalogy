@@ -146,10 +146,6 @@ res.json({
     "meta"
   ],
 
-  idPrefixes: [
-    "anime:"
-  ],
-
   types: [
     "movie",
     "series"
@@ -196,7 +192,7 @@ app.get("/catalog/:type/:id.json", async (req, res) => {
     const metas =
       items.map(item => ({
 
-        id: `anime:${item.imdb_id}`,
+        id: ite.imdb_id,
 
         type:
           item.mediatype === "movie"
@@ -245,11 +241,7 @@ app.get(
       id
     } = req.params;
 
-    const imdbId =
-      id.replace(
-        "anime:",
-        ""
-      );
+    const imdbId = id;
 
     try {
 
@@ -259,14 +251,6 @@ app.get(
           type
         );
       
-console.log({
-  type,
-  id
-});
-
-console.log(meta);
-      
-
       if (!meta) {
 
         return res.json({
@@ -291,7 +275,7 @@ console.log(meta);
             meta.overview,
 
           poster:
-            getPoster(id),
+            getPoster(imdbId),
 
           background:
             meta.backdrop_path
