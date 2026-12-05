@@ -20,7 +20,7 @@ const CATALOGS = [
   {
     type: "Anime",
     id: "anime-movies",
-    name: "Anime Movies",
+    name: " Movies",
     user: "sternbear2",
     slug: "anime-movies"
   },
@@ -191,7 +191,7 @@ app.get("/catalog/:type/:id.json", async (req, res) => {
     const metas =
       items.map(item => ({
 
-        id: item.imdb_id,
+        id: `anime:${item.imdb_id}`,
 
         type:
           item.mediatype === "movie"
