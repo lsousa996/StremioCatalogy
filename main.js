@@ -110,9 +110,9 @@ async function getTMDBMeta(
     await response.json();
 
   const result =
-    type === "movie"
-      ? data.movie_results?.[0]
-      : data.tv_results?.[0];
+  type === "movie"
+    ? data.movie_results?.[0]
+    : data.tv_results?.[0];
 
   if (!result) {
     return null;
@@ -243,10 +243,18 @@ app.get(
     try {
 
       const meta =
-        await getTMDBData(
-          id,
-          type
-        );
+  await getTMDBData(
+    id,
+    type
+  );
+
+console.log({
+  type,
+  id
+});
+
+console.log(meta);
+      
 
       if (!meta) {
 
