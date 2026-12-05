@@ -183,48 +183,38 @@ app.get("/catalog/:type/:id.json", async (req, res) => {
 
     const data =
   await response.json();
-
-console.log("MDBLIST DATA:");
-console.log(JSON.stringify(data, null, 2));
-
+    
 const items = [
   ...(data.movies || []),
   ...(data.shows || [])
 ];
 
-  console.log("ITEMS:", items.length);
+const metas =
+  items.map(item => ({
 
-  console.log("PRIMEIRO ITEM:");
-  console.log(items[0]);
+    id: item.imdb_id,
+
+    type:
+      item.mediatype === "movie"
+        ? "movie"
+        : "series",
+
+    name: item.title,
+
+    poster:
+      getPoster(
+        item.imdb_id
+      ),
+
+    releaseInfo:
+      String(
+        item.release_year ||
+        item.ano_de_lançamento ||
+        ""
+      )
+
+  }));
     
-    const metas =
-      items.map(item => ({
-        
-      console.log("ANTES DO MAP:", items.length);
-        
-        id: item.imdb_id,
-
-        type:
-          item.mediatype === "movie"
-            ? "movie"
-            : "series",
-
-        name: item.title,
-
-        poster: getPoster(
-          item.imdb_id
-        ),
-
-        releaseInfo:
-          String(
-            item.release_year ||
-            item.ano_de_lançamento ||
-            ""
-          )
-      }));
-
-  console.log("METAS:", metas.length);
-
     return res.json({
       metas
     });
