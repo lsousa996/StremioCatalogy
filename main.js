@@ -182,12 +182,17 @@ app.get("/catalog/:type/:id.json", async (req, res) => {
       await fetch(endpoint);
 
     const data =
-      await response.json();
+  await response.json();
 
-    const items = [
-      ...(data.movies || []),
-      ...(data.shows || [])
-    ];
+console.log("MDBLIST DATA:");
+console.log(JSON.stringify(data, null, 2));
+
+const items = [
+  ...(data.movies || []),
+  ...(data.shows || [])
+];
+
+console.log("ITEMS:", items.length);
 
     const metas =
       items.map(item => ({
