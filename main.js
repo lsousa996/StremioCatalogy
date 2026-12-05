@@ -3,6 +3,10 @@ import cors from "cors";
 import dotenv from "dotenv";
 
 dotenv.config();
+const tmdbCache = new Map();
+
+const CACHE_DURATION =
+  1000 * 60 * 60 * 24;
 
 const app = express();
 
@@ -37,6 +41,46 @@ const CATALOGS = [
   }
 ];
 
+function getFromCache(key) {
+
+  const cached =
+    tmdbCache.get(key);
+
+  if (!cached) {
+    return null;
+  }
+
+  const expired =
+    Date.now() -
+    cached.timestamp >
+    CACHE_DURATION;
+
+  if (expired) {
+
+    tmdbCache.delete(key);
+
+    return null;
+  }
+
+  return cached.data;
+}
+
+function saveToCache(
+  key,
+  data
+) {
+
+  tmdbCache.set(
+    key,
+    {
+      data,
+      timestamp:
+        Date.now()
+    }
+  );
+
+}
+
 function getPoster(imdbId) {
   return `https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/${imdbId}.jpg`;
 }
@@ -57,8 +101,7 @@ app.get("/manifest.json", (req, res) => {
       "https://raw.githubusercontent.com/stremio/stremio-art/main/Anime/logo.png",
 
     resources: [
-      "catalog",
-      "meta"
+      "catalog"
     ],
 
     types: [
@@ -66,6 +109,46 @@ app.get("/manifest.json", (req, res) => {
       "series"
     ],
 
+    async function getTMDBData(
+  imdbId,
+  type
+) {
+
+  const cacheKey =
+    `${type}:${imdbId}`;
+
+  const cached =
+    getFromCache(cacheKey);
+
+  if (cached) {
+    return cached;
+  }
+
+  const response =
+    await fetch(
+      `https://api.themoviedb.org/3/find/${imdbId}?api_key=${process.env.TMDB_API_KEY}&external_source=imdb_id&language=pt-BR`
+    );
+
+  const data =
+    await response.json();
+
+  const result =
+    type === "movie"
+      ? data.movie_results?.[0]
+      : data.tv_results?.[0];
+
+  if (!result) {
+    return null;
+  }
+
+  saveToCache(
+    cacheKey,
+    result
+  );
+
+  return result;
+}
+    
     catalogs: CATALOGS.map(c => ({
       type: c.type,
       id: c.id,
