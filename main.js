@@ -242,8 +242,8 @@ app.get(
 
     try {
 
-      const meta =
-  await getTMDBData(
+    const meta =
+  await getTMDBMeta(
     id,
     type
   );
