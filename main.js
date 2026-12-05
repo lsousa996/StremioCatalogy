@@ -231,6 +231,18 @@ app.get("/", (req, res) => {
   res.redirect("/manifest.json");
 });
 
+app.get("/teste-tmdb", async (req, res) => {
+
+  const response = await fetch(
+    `https://api.themoviedb.org/3/find/tt2560140?api_key=${process.env.TMDB_API_KEY}&external_source=imdb_id&language=pt-BR`
+  );
+
+  const data = await response.json();
+
+  res.json(data);
+
+});
+
 app.listen(PORT, () => {
   console.log(
     `Anime Hub rodando na porta ${PORT}`
