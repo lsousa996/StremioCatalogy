@@ -128,34 +128,39 @@ async function getTMDBMeta(
 
 app.get("/manifest.json", (req, res) => {
 
-  res.json({
-    id: "com.filmax.animehub",
+res.json({
+  id: "com.filmax.animehub",
 
-    version: "1.0.0",
+  version: "1.0.0",
 
-    name: "Anime Hub",
+  name: "Anime Hub",
 
-    description:
-      "Anime catalogs powered by MDBList",
+  description:
+    "Anime catalogs powered by MDBList",
 
-    logo:
-      "https://raw.githubusercontent.com/stremio/stremio-art/main/Anime/logo.png",
+  logo:
+    "https://raw.githubusercontent.com/stremio/stremio-art/main/Anime/logo.png",
 
-    resources: [
-      "catalog"
-    ],
+  resources: [
+    "catalog",
+    "meta"
+  ],
 
-    types: [
-      "movie",
-      "series"
-    ],
-    
-    catalogs: CATALOGS.map(c => ({
-      type: c.type,
-      id: c.id,
-      name: c.name
-    }))
-  });
+  idPrefixes: [
+    "anime:"
+  ],
+
+  types: [
+    "movie",
+    "series"
+  ],
+
+  catalogs: CATALOGS.map(c => ({
+    type: c.type,
+    id: c.id,
+    name: c.name
+  }))
+});
 
 });
 
@@ -240,14 +245,20 @@ app.get(
       id
     } = req.params;
 
+    const imdbId =
+      id.replace(
+        "anime:",
+        ""
+      );
+
     try {
 
-    const meta =
-  await getTMDBMeta(
-    id,
-    type
-  );
-
+      const meta =
+        await getTMDBMeta(
+          imdbId,
+          type
+        );
+      
 console.log({
   type,
   id
