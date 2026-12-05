@@ -57,7 +57,8 @@ app.get("/manifest.json", (req, res) => {
       "https://raw.githubusercontent.com/stremio/stremio-art/main/Anime/logo.png",
 
     resources: [
-      "catalog"
+      "catalog",
+      "meta"
     ],
 
     types: [
