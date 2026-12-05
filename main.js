@@ -2,11 +2,12 @@ import express from "express";
 import cors from "cors";
 import dotenv from "dotenv";
 
-dotenv.config();
 const tmdbCache = new Map();
 
 const CACHE_DURATION =
   1000 * 60 * 60 * 24;
+
+dotenv.config();
 
 const app = express();
 
