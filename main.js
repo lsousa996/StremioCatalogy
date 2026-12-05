@@ -231,17 +231,77 @@ app.get("/", (req, res) => {
   res.redirect("/manifest.json");
 });
 
-app.get("/teste-tmdb", async (req, res) => {
+app.get(
+  "/meta/:type/:id.json",
+  async (req, res) => {
 
-  const response = await fetch(
-    `https://api.themoviedb.org/3/find/tt2560140?api_key=${process.env.TMDB_API_KEY}&external_source=imdb_id&language=pt-BR`
-  );
+    const {
+      type,
+      id
+    } = req.params;
 
-  const data = await response.json();
+    try {
 
-  res.json(data);
+      const meta =
+        await getTMDBData(
+          id,
+          type
+        );
 
-});
+      if (!meta) {
+
+        return res.json({
+          meta: {}
+        });
+
+      }
+
+      return res.json({
+
+        meta: {
+
+          id,
+
+          type,
+
+          name:
+            meta.name ||
+            meta.title,
+
+          description:
+            meta.overview,
+
+          poster:
+            getPoster(id),
+
+          background:
+            meta.backdrop_path
+              ? `https://image.tmdb.org/t/p/original${meta.backdrop_path}`
+              : null,
+
+          releaseInfo:
+            (
+              meta.first_air_date ||
+              meta.release_date ||
+              ""
+            ).split("-")[0]
+
+        }
+
+      });
+
+    } catch (err) {
+
+      console.error(err);
+
+      return res.json({
+        meta: {}
+      });
+
+    }
+
+  }
+);
 
 app.listen(PORT, () => {
   console.log(
