@@ -192,12 +192,17 @@ const items = [
   ...(data.shows || [])
 ];
 
-console.log("ITEMS:", items.length);
+  console.log("ITEMS:", items.length);
 
+  console.log("PRIMEIRO ITEM:");
+  console.log(items[0]);
+    
     const metas =
       items.map(item => ({
-
-        id: ite.imdb_id,
+        
+      console.log("ANTES DO MAP:", items.length);
+        
+        id: item.imdb_id,
 
         type:
           item.mediatype === "movie"
@@ -217,6 +222,8 @@ console.log("ITEMS:", items.length);
             ""
           )
       }));
+
+  console.log("METAS:", metas.length);
 
     return res.json({
       metas
