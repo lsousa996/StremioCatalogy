@@ -85,31 +85,7 @@ function getPoster(imdbId) {
   return `https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/${imdbId}.jpg`;
 }
 
-app.get("/manifest.json", (req, res) => {
-
-  res.json({
-    id: "com.filmax.animehub",
-
-    version: "1.0.0",
-
-    name: "Anime Hub",
-
-    description:
-      "Anime catalogs powered by MDBList",
-
-    logo:
-      "https://raw.githubusercontent.com/stremio/stremio-art/main/Anime/logo.png",
-
-    resources: [
-      "catalog"
-    ],
-
-    types: [
-      "movie",
-      "series"
-    ],
-
-    async function getTMDBData(
+async function getTMDBMeta(
   imdbId,
   type
 ) {
@@ -148,6 +124,30 @@ app.get("/manifest.json", (req, res) => {
 
   return result;
 }
+
+app.get("/manifest.json", (req, res) => {
+
+  res.json({
+    id: "com.filmax.animehub",
+
+    version: "1.0.0",
+
+    name: "Anime Hub",
+
+    description:
+      "Anime catalogs powered by MDBList",
+
+    logo:
+      "https://raw.githubusercontent.com/stremio/stremio-art/main/Anime/logo.png",
+
+    resources: [
+      "catalog"
+    ],
+
+    types: [
+      "movie",
+      "series"
+    ],
     
     catalogs: CATALOGS.map(c => ({
       type: c.type,
