@@ -305,15 +305,18 @@ app.get(
 
       });
 
-    } catch (err) {
+    } catch (error) {
 
-      console.error(err);
+  console.error(
+    "CATALOG ERROR:",
+    error
+  );
 
-      return res.json({
-        meta: {}
-      });
+  return res.json({
+    metas: []
+  });
 
-    }
+}
 
   }
 );
