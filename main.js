@@ -139,10 +139,58 @@ function getDefaultCatalog(
 
 }
 
+function findCatalogById(
+  catalogId
+) {
+
+  const parts =
+    catalogId.split("-");
+
+  const category =
+    parts.shift();
+
+  const group =
+    parts.join("-");
+
+  const entries =
+    CONFIG[category];
+
+  if (!entries) {
+    return null;
+  }
+
+  const normalizedGroup =
+    group.replace(
+      /-/g,
+      " "
+    );
+
+  return entries.find(
+    item =>
+      item.group
+        .toLowerCase()
+        .replace(
+          /\s+/g,
+          " "
+        ) ===
+        normalizedGroup
+          .toLowerCase() &&
+      item.default === true
+  );
+
+}
+
+
 console.log(
   getDefaultCatalog(
     "anime",
     "Populares"
+  )
+);
+
+console.log(
+  findCatalogById(
+    "anime-populares"
   )
 );
 
