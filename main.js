@@ -1,6 +1,8 @@
 import express from "express";
 import cors from "cors";
 import dotenv from "dotenv";
+import fs from "fs";
+import path from "path";
 
 const tmdbCache = new Map();
 
@@ -16,11 +18,65 @@ app.use(cors());
 const PORT = process.env.PORT || 7000;
 const MDBLIST_API_KEY = process.env.MDBLIST_API_KEY;
 
+function loadConfig() {
+
+  const configDir =
+    path.join(
+      process.cwd(),
+      "config"
+    );
+
+  const files = [
+    "anime.json",
+    "movie.json",
+    "series.json",
+    "infantil.json"
+  ];
+
+  const config = {};
+
+  for (const file of files) {
+
+    const category =
+      file.replace(
+        ".json",
+        ""
+      );
+
+    const filePath =
+      path.join(
+        configDir,
+        file
+      );
+
+    const content =
+      fs.readFileSync(
+        filePath,
+        "utf8"
+      );
+
+    config[category] =
+      JSON.parse(content);
+
+  }
+
+  return config;
+
+}
+
 /*
 |--------------------------------------------------------------------------
 | CATÁLOGOS
 |--------------------------------------------------------------------------
 */
+
+const CONFIG =
+  loadConfig();
+
+console.log(
+  "CONFIG LOADED:",
+  Object.keys(CONFIG)
+);
 
 const CATALOGS = [
   {
