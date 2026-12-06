@@ -377,6 +377,16 @@ app.get("/catalog/:type/:id.json", async (req, res) => {
       c => c.id === req.params.id
     );
 
+  const dynamicCatalog =
+    findCatalogById(
+      req.params.id
+    );
+  
+  console.log(
+    "DYNAMIC:",
+    dynamicCatalog
+  );
+  
   if (!catalog) {
     return res.json({
       metas: []
