@@ -1,0 +1,17 @@
+[
+  {
+    "group": "Todos",
+    "name": "Lista Completa",
+    "user": "hboinay",
+    "slug": "all-movies",
+    "default": true
+  },
+
+  {
+    "group": "Populares",
+    "name": "Trending",
+    "user": "hboinay",
+    "slug": "trending-movies",
+    "default": true
+  }
+]
