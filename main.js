@@ -73,9 +73,53 @@ function loadConfig() {
 const CONFIG =
   loadConfig();
 
+function buildManifestCatalogs() {
+
+  const catalogs = [];
+
+  Object.entries(CONFIG)
+    .forEach(
+      ([category, entries]) => {
+
+        const groups =
+          [
+            ...new Set(
+              entries.map(
+                item => item.group
+              )
+            )
+          ];
+
+        groups.forEach(
+          group => {
+
+            catalogs.push({
+
+              type: category,
+
+              id:
+                `${category.toLowerCase()}-${group.toLowerCase()}`,
+
+              name: group
+
+            });
+
+          }
+        );
+
+      }
+    );
+
+  return catalogs;
+
+}
+
+const GENERATED_CATALOGS =
+  buildManifestCatalogs();
+
 console.log(
-  "CONFIG LOADED:",
-  Object.keys(CONFIG)
+  "GENERATED:",
+  GENERATED_CATALOGS.length
 );
 
 const CATALOGS = [
