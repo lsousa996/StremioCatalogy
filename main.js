@@ -289,11 +289,8 @@ res.json({
     "series"
   ],
 
-  catalogs: CATALOGS.map(c => ({
-    type: c.type,
-    id: c.id,
-    name: c.name
-  }))
+  catalogs: GENERATED_CATALOGS
+
 });
 
 });
