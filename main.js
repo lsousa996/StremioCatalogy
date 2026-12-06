@@ -118,6 +118,14 @@ const GENERATED_CATALOGS =
   buildManifestCatalogs();
 
 console.log(
+  JSON.stringify(
+    GENERATED_CATALOGS,
+    null,
+    2
+  )
+);
+
+console.log(
   "GENERATED:",
   GENERATED_CATALOGS.length
 );
