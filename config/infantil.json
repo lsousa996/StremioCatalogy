@@ -1,0 +1,17 @@
+[
+  {
+    "group": "Desenhos Animados",
+    "name": "Lista Completa",
+    "user": "techtitus",
+    "slug": "cartoon-network",
+    "default": true
+  },
+
+  {
+    "group": "Studios",
+    "name": "Nickelodeon",
+    "user": "techtitus",
+    "slug": "nickelodeon",
+    "default": true
+  }
+]
