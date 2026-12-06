@@ -396,8 +396,14 @@ app.get("/catalog/:type/:id.json", async (req, res) => {
   try {
 
     const endpoint =
-      `https://api.mdblist.com/lists/${catalog.user}/${catalog.slug}/items?apikey=${MDBLIST_API_KEY}&limit=100`;
+  `https://api.mdblist.com/lists/${dynamicCatalog.user}/${dynamicCatalog.slug}/items?apikey=${MDBLIST_API_KEY}&limit=100`;
 
+console.log(
+  "USING CONFIG:",
+  dynamicCatalog.user,
+  dynamicCatalog.slug
+);
+    
     const response =
       await fetch(endpoint);
 
