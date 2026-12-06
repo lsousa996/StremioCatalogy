@@ -1,0 +1,25 @@
+[
+  {
+    "group": "Todos",
+    "name": "Lista Completa",
+    "user": "hboinay",
+    "slug": "all-anime",
+    "default": true
+  },
+
+  {
+    "group": "Populares",
+    "name": "Trending",
+    "user": "zebus",
+    "slug": "anime-airing",
+    "default": true
+  },
+
+  {
+    "group": "Populares",
+    "name": "Anime TV",
+    "user": "denes97",
+    "slug": "anime-tv-list-7f3ee625-b297-4626-bfaa-db2ee2dbbc9f",
+    "default": false
+  }
+]
