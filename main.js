@@ -117,11 +117,32 @@ function buildManifestCatalogs() {
 const GENERATED_CATALOGS =
   buildManifestCatalogs();
 
+function getDefaultCatalog(
+  category,
+  group
+) {
+
+  const entries =
+    CONFIG[
+      category.toLowerCase()
+    ];
+
+  if (!entries) {
+    return null;
+  }
+
+  return entries.find(
+    item =>
+      item.group === group &&
+      item.default === true
+  );
+
+}
+
 console.log(
-  JSON.stringify(
-    GENERATED_CATALOGS,
-    null,
-    2
+  getDefaultCatalog(
+    "anime",
+    "Populares"
   )
 );
 
