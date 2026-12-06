@@ -373,9 +373,9 @@ res.json({
 app.get("/catalog/:type/:id.json", async (req, res) => {
 
   const catalog =
-    CATALOGS.find(
-      c => c.id === req.params.id
-    );
+  findCatalogById(
+    req.params.id
+  );
 
   const dynamicCatalog =
     findCatalogById(
