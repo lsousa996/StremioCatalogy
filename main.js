@@ -1,11 +1,6 @@
 import express from "express";
 import cors from "cors";
 import dotenv from "dotenv";
-import anime from "./config/anime.json" with { type: "json" };
-import movie from "./config/movie.json" with { type: "json" };
-import series from "./config/series.json" with { type: "json" };
-import infantil from "./config/infantil.json" with { type: "json" };
-
 
 const tmdbCache = new Map();
 
@@ -27,12 +22,31 @@ const MDBLIST_API_KEY = process.env.MDBLIST_API_KEY;
 |--------------------------------------------------------------------------
 */
 
-const CONFIG = {
-  Movie: movie,
-  Series: series,
-  Animes: anime,
-  Infantil: infantil
-};
+const CATALOGS = [
+  {
+    type: "Anime",
+    id: "anime-movies",
+    name: " Movies",
+    user: "sternbear2",
+    slug: "anime-movies"
+  },
+
+  {
+    type: "Anime",
+    id: "anime-tv",
+    name: "Anime TV",
+    user: "denes97",
+    slug: "anime-tv-list-7f3ee625-b297-4626-bfaa-db2ee2dbbc9f"
+  },
+
+  {
+    type: "Anime",
+    id: "anime-airing",
+    name: "Anime Airing",
+    user: "zebus",
+    slug: "anime-airing"
+  }
+];
 
 /*
 |--------------------------------------------------------------------------
