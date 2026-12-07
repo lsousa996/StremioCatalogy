@@ -1,0 +1,5 @@
+[
+  { "name": "series", "user": "an-kah", "slug": "popular-korean-shows", "default": true },
+  { "name": "filmes", "user": "an-kah", "slug": "popular-korean-movies", "default": false },
+  { "name": "trending", "user": "snoak", "slug": "kdrama-trending", "default": false }
+]
