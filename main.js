@@ -263,16 +263,9 @@ function findCatalogById(
     return null;
   }
 
-  const normalizedGroup =
-  group.replace(
-    /-/g,
-    " "
-  );
-
 return entries.find(
   item =>
-    item.group ===
-      normalizedGroup &&
+    item.group === group &&
     item.default === true
 );
   
