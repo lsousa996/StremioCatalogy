@@ -1,21 +1,116 @@
 [
-  { "name": "populares", "user": "hboinay", "slug": "trending-series", "default": true },
-  { "name": "trending", "user": "hboinay", "slug": "trending-series", "default": false },
-  { "name": "destaques", "user": "snoak", "slug": "todays-most-popular-shows-on-television-stats", "default": false },
-  { "name": "lancamentos", "user": "garycrawfordgc", "slug": "latest-tv-shows", "default": false },
-  { "name": "acao", "user": "snoak", "slug": "action-shows", "default": false },
-  { "name": "comedia", "user": "garycrawfordgc", "slug": "comedy-shows", "default": false },
-  { "name": "crime", "user": "garycrawfordgc", "slug": "crime-shows", "default": false },
-  { "name": "documentarios", "user": "snoak", "slug": "latest-documentary-tv-shows", "default": false },
-  { "name": "drama", "user": "garycrawfordgc", "slug": "drama-shows", "default": false },
-  { "name": "espionagem", "user": "hboinay", "slug": "spy-series", "default": false },
-  { "name": "esporte", "user": "andyhawks", "slug": "sports-favorites", "default": false },
-  { "name": "fantasia", "user": "hboinay", "slug": "fantasy-series", "default": false },
-  { "name": "ficcao-cientifica", "user": "garycrawfordgc", "slug": "sci-fi-shows", "default": false },
-  { "name": "marvel", "user": "snoak", "slug": "mcu-shows", "default": false },
-  { "name": "novelas", "user": "fpragana", "slug": "novelas-brasileiras", "default": false },
-  { "name": "romance", "user": "snoak", "slug": "latest-romance-shows", "default": false },
-  { "name": "sitcom", "user": "rasenringu", "slug": "non-animited-sitcoms", "default": false },
-  { "name": "suspense", "user": "snoak", "slug": "latest-thriller-shows", "default": false },
-  { "name": "terror", "user": "garycrawfordgc", "slug": "horror-shows", "default": false }
+  {
+    "name": "acao",
+    "user": "snoak",
+    "slug": "action-shows",
+    "default": false
+  },
+  {
+    "name": "comedia",
+    "user": "garycrawfordgc",
+    "slug": "comedy-shows",
+    "default": false
+  },
+  {
+    "name": "crime",
+    "user": "garycrawfordgc",
+    "slug": "crime-shows",
+    "default": false
+  },
+  {
+    "name": "destaques",
+    "user": "snoak",
+    "slug": "todays-most-popular-shows-on-television-stats",
+    "default": false
+  },
+  {
+    "name": "documentarios",
+    "user": "snoak",
+    "slug": "latest-documentary-tv-shows",
+    "default": false
+  },
+  {
+    "name": "drama",
+    "user": "garycrawfordgc",
+    "slug": "drama-shows",
+    "default": false
+  },
+  {
+    "name": "espionagem",
+    "user": "hboinay",
+    "slug": "spy-series",
+    "default": false
+  },
+  {
+    "name": "esporte",
+    "user": "andyhawks",
+    "slug": "sports-favorites",
+    "default": false
+  },
+  {
+    "name": "fantasia",
+    "user": "hboinay",
+    "slug": "fantasy-series",
+    "default": false
+  },
+  {
+    "name": "ficcao-cientifica",
+    "user": "garycrawfordgc",
+    "slug": "sci-fi-shows",
+    "default": false
+  },
+  {
+    "name": "lancamentos",
+    "user": "garycrawfordgc",
+    "slug": "latest-tv-shows",
+    "default": false
+  },
+  {
+    "name": "marvel",
+    "user": "snoak",
+    "slug": "mcu-shows",
+    "default": false
+  },
+  {
+    "name": "novelas",
+    "user": "fpragana",
+    "slug": "novelas-brasileiras",
+    "default": false
+  },
+  {
+    "name": "populares",
+    "user": "hboinay",
+    "slug": "all-series",
+    "default": true
+  },
+  {
+    "name": "romance",
+    "user": "snoak",
+    "slug": "latest-romance-shows",
+    "default": false
+  },
+  {
+    "name": "sitcom",
+    "user": "rasenringu",
+    "slug": "non-animited-sitcoms",
+    "default": false
+  },
+  {
+    "name": "suspense",
+    "user": "snoak",
+    "slug": "latest-thriller-shows",
+    "default": false
+  },
+  {
+    "name": "terror",
+    "user": "garycrawfordgc",
+    "slug": "horror-shows",
+    "default": false
+  },
+  {
+    "name": "trending",
+    "user": "hboinay",
+    "slug": "trending-series",
+    "default": false
+  }
 ]
