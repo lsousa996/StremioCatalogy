@@ -294,6 +294,32 @@ function getGroups(
 
 }
 
+function findCatalog(
+  category,
+  name
+) {
+
+  const entries =
+    CONFIG[category];
+
+  if (!entries) {
+    return null;
+  }
+
+  return entries.find(
+    item =>
+      item.name === name
+  );
+
+}
+
+console.log(
+  findCatalog(
+    "movie",
+    "top-imdb"
+  )
+);
+
 function findCatalogById(
   catalogId
 ) {
