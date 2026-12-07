@@ -181,49 +181,20 @@ function findCatalogById(
   }
 
   const normalizedGroup =
-  group
-    .replace(/-/g, " ")
-    .normalize("NFD")
-    .replace(/[\u0300-\u036f]/g, "");
-
-  return entries.find(
-    item =>
-      item.group
-      .toLowerCase()
-      .normalize("NFD")
-      .replace(/[\u0300-\u036f]/g, "")
-      .replace(/\s+/g, " ")
-        === normalizedGroup.toLowerCase() &&
-      item.default === true
+  group.replace(
+    /-/g,
+    " "
   );
 
+return entries.find(
+  item =>
+    item.group ===
+      normalizedGroup &&
+    item.default === true
+);
+  
 }
 
-const CATALOGS = [
-  {
-    type: "Anime",
-    id: "anime-movies",
-    name: " Movies",
-    user: "sternbear2",
-    slug: "anime-movies"
-  },
-
-  {
-    type: "Anime",
-    id: "anime-tv",
-    name: "Anime TV",
-    user: "denes97",
-    slug: "anime-tv-list-7f3ee625-b297-4626-bfaa-db2ee2dbbc9f"
-  },
-
-  {
-    type: "Anime",
-    id: "anime-airing",
-    name: "Anime Airing",
-    user: "zebus",
-    slug: "anime-airing"
-  }
-];
 
 /*
 |--------------------------------------------------------------------------
@@ -394,16 +365,6 @@ app.get("/catalog/:type/:id.json", async (req, res) => {
 
     const data =
   await response.json();
-
-console.log(
-  "MOVIES:",
-  data.movies?.length || 0
-);
-
-console.log(
-  "SHOWS:",
-  data.shows?.length || 0
-);
     
 const items = [
   ...(data.movies || []),
