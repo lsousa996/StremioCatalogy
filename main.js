@@ -250,7 +250,7 @@ async function getTMDBMeta(
 app.get("/manifest.json", (req, res) => {
 
 res.json({
-  id: "com.filmax.animehub",
+  id: "com.filmax.catalogs",
 
   version: "1.0.0",
 
