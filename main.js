@@ -186,15 +186,6 @@ const GENERATED_CATALOGS =
 const GENERATED_FEATURED =
   buildFeaturedCatalogs();
 
-console.log(
-  "FEATURED:",
-  GENERATED_FEATURED
-);
-
-console.log(
-  GENERATED_FEATURED
-);
-
 function findCatalog(
   category,
   catalogName
@@ -214,13 +205,6 @@ function findCatalog(
   );
 
 }
-
-console.log(
-  findCatalog(
-    "movie",
-    "top-imdb"
-  )
-);
 
 /*
 |--------------------------------------------------------------------------
@@ -369,179 +353,97 @@ catalogs: GENERATED_CATALOGS
 */
 
 app.get(
-  "/groups/:category.json",
-  (req, res) => {
+  "/catalog/:type/:id.json",
+  async (req, res) => {
 
-    const {
-      category
-    } = req.params;
+    const parts =
+      req.params.id.split("-");
 
-    return res.json({
+    const category =
+      parts.shift();
 
-      groups:
-        getGroups(
-          category
-        )
-
-    });
-
-  }
-);
-
-app.get(
-  "/options/:category/:group.json",
-  (req, res) => {
-
-    const {
-      category,
-      group
-    } = req.params;
-
-    return res.json({
-
-      options:
-        getCatalogOptions(
-          category,
-          group
-        )
-
-    });
-
-  }
-);
-
-app.get(
-  "/default/:category/:group.json",
-  (req, res) => {
-
-    const {
-      category,
-      group
-    } = req.params;
+    const catalogName =
+      parts.join("-");
 
     const catalog =
-      getDefaultCatalog(
+      findCatalog(
         category,
-        group
+        catalogName
       );
 
-    return res.json({
-      default: catalog
-    });
+    if (!catalog) {
+
+      return res.json({
+        metas: []
+      });
+
+    }
+
+    try {
+
+      const endpoint =
+        `https://api.mdblist.com/lists/${catalog.user}/${catalog.slug}/items?apikey=${MDBLIST_API_KEY}&limit=100`;
+
+      const response =
+        await fetch(
+          endpoint
+        );
+
+      const data =
+        await response.json();
+
+      const items = [
+        ...(data.movies || []),
+        ...(data.shows || [])
+      ];
+
+      const metas =
+        items.map(
+          item => ({
+
+            id:
+              item.imdb_id,
+
+            type:
+              item.mediatype === "movie"
+                ? "movie"
+                : "series",
+
+            name:
+              item.title,
+
+            poster:
+              getPoster(
+                item.imdb_id
+              ),
+
+            releaseInfo:
+              String(
+                item.release_year ||
+                item.ano_de_lançamento ||
+                ""
+              )
+
+          })
+        );
+
+      return res.json({
+        metas
+      });
+
+    }
+    catch (error) {
+
+      console.error(error);
+
+      return res.json({
+        metas: []
+      });
+
+    }
 
   }
 );
-
-app.get("/catalog/:type/:id.json", async (req, res) => {
-
-
-  
-  const dynamicCatalog =
-    findCatalogById(
-      req.params.id
-    );
-
-console.log(
-  "DYNAMIC:",
-  dynamicCatalog
-);
-  
-  const selectedList =
-  req.query.list;
-
-let activeCatalog =
-  dynamicCatalog;
-
-
- if (!dynamicCatalog) {
-    return res.json({
-      metas: []
-    });
-  }
-
-if (
-  selectedList &&
-  dynamicCatalog
-) {
-
-  const category =
-    req.params.id
-      .split("-")[0];
-
-  const group =
-    dynamicCatalog.group;
-
-  const selected =
-    findCatalogByName(
-      category,
-      group,
-      selectedList
-    );
-
-  if (selected) {
-    activeCatalog =
-      selected;
-  }
-
-}
-  
-  try {
-
-    const endpoint =
-  `https://api.mdblist.com/lists/${activeCatalog.user}/${activeCatalog.slug}/items?apikey=${MDBLIST_API_KEY}&limit=100`;
-
-
-    const response =
-      await fetch(endpoint);
-
-    const data =
-  await response.json();
-    
-const items = [
-  ...(data.movies || []),
-  ...(data.shows || [])
-];
-
-const metas =
-  items.map(item => ({
-
-    id: item.imdb_id,
-
-    type:
-      item.mediatype === "movie"
-        ? "movie"
-        : "series",
-
-    name: item.title,
-
-    poster:
-      getPoster(
-        item.imdb_id
-      ),
-
-    releaseInfo:
-      String(
-        item.release_year ||
-        item.ano_de_lançamento ||
-        ""
-      )
-
-  }));
-    
-    return res.json({
-      metas
-    });
-
-  } catch (error) {
-
-    console.error(error);
-
-    return res.json({
-      metas: []
-    });
-
-  }
-});
 
 /*
 |--------------------------------------------------------------------------
