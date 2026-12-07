@@ -262,6 +262,10 @@ res.json({
   logo:
     "https://raw.githubusercontent.com/lsousa996/StremioCatalogy/main/assets/logotipo.png",
 
+  background:
+    "https://raw.githubusercontent.com/lsousa996/StremioCatalogy/main/assets/banner.png",
+  
+
   resources: [
     "catalog",
     "meta"
