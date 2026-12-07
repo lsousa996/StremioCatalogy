@@ -1,74 +1,8 @@
 [
   {
-    "name": "desenhos-animados",
-    "user": "techtitus",
-    "slug": "cartoon-network",
-    "default": true
-  },
-  {
-    "name": "filmes-animados",
-    "user": "rasenringu",
-    "slug": "animated-movies",
-    "default": false
-  },
-  {
-    "name": "nickelodeon",
-    "user": "techtitus",
-    "slug": "nickelodeon",
-    "default": false
-  },
-  {
-    "name": "disney-channel",
-    "user": "awesomeaustn",
-    "slug": "disney-channel-shows",
-    "default": false
-  },
-  {
-    "name": "cartoon-network",
-    "user": "techtitus",
-    "slug": "cartoon-network",
-    "default": false
-  },
-  {
-    "name": "pixar",
+    "name": "aardman",
     "user": "wheezer0610",
-    "slug": "pixar",
-    "default": false
-  },
-  {
-    "name": "walt-disney",
-    "user": "tubeman",
-    "slug": "walt-disney-animation-studios",
-    "default": false
-  },
-  {
-    "name": "dreamworks",
-    "user": "wheezer0610",
-    "slug": "dreamworks",
-    "default": false
-  },
-  {
-    "name": "sony-pictures",
-    "user": "wheezer0610",
-    "slug": "sony-pictures-animation",
-    "default": false
-  },
-  {
-    "name": "warner-bros",
-    "user": "restjack",
-    "slug": "warner-bros-animation",
-    "default": false
-  },
-  {
-    "name": "marvel",
-    "user": "jarvis-14749120",
-    "slug": "marvel-animated-tv-shows",
-    "default": false
-  },
-  {
-    "name": "illumination",
-    "user": "wheezer0610",
-    "slug": "illumination-entertainment",
+    "slug": "aardman",
     "default": false
   },
   {
@@ -78,9 +12,75 @@
     "default": false
   },
   {
-    "name": "aardman",
+    "name": "cartoon-network",
+    "user": "techtitus",
+    "slug": "cartoon-network",
+    "default": false
+  },
+  {
+    "name": "desenhos-animados",
+    "user": "cardinal-syn",
+    "slug": "cartoons",
+    "default": true
+  },
+  {
+    "name": "disney-channel",
+    "user": "awesomeaustn",
+    "slug": "disney-channel-shows",
+    "default": false
+  },
+  {
+    "name": "dreamworks",
     "user": "wheezer0610",
-    "slug": "aardman",
+    "slug": "dreamworks",
+    "default": false
+  },
+  {
+    "name": "filmes-animados",
+    "user": "iheartelijah",
+    "slug": "animated-movies",
+    "default": false
+  },
+  {
+    "name": "illumination",
+    "user": "wheezer0610",
+    "slug": "illumination-entertainment",
+    "default": false
+  },
+  {
+    "name": "marvel",
+    "user": "jarvis-14749120",
+    "slug": "marvel-animated-tv-shows",
+    "default": false
+  },
+  {
+    "name": "nickelodeon",
+    "user": "techtitus",
+    "slug": "nickelodeon",
+    "default": false
+  },
+  {
+    "name": "pixar",
+    "user": "wheezer0610",
+    "slug": "pixar",
+    "default": false
+  },
+  {
+    "name": "sony-pictures",
+    "user": "wheezer0610",
+    "slug": "sony-pictures-animation",
+    "default": false
+  },
+  {
+    "name": "walt-disney",
+    "user": "tubeman",
+    "slug": "walt-disney-animation-studios",
+    "default": false
+  },
+  {
+    "name": "warner-bros",
+    "user": "restjack",
+    "slug": "warner-bros-animation",
     "default": false
   }
 ]
