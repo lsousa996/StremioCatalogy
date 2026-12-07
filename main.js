@@ -188,17 +188,6 @@ console.log(
   )
 );
 
-console.log(
-  findCatalogById(
-    "anime-populares"
-  )
-);
-
-console.log(
-  "GENERATED:",
-  GENERATED_CATALOGS.length
-);
-
 const CATALOGS = [
   {
     type: "Anime",
@@ -376,11 +365,16 @@ app.get("/catalog/:type/:id.json", async (req, res) => {
     findCatalogById(
       req.params.id
     );
-  
-  console.log(
-    "DYNAMIC:",
-    dynamicCatalog
-  );
+
+console.log(
+  "REQUEST:",
+  req.params.id
+);
+
+console.log(
+  "DYNAMIC:",
+  dynamicCatalog
+);
   
  if (!dynamicCatalog) {
     return res.json({
