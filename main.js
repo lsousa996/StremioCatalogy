@@ -152,7 +152,8 @@ const GENERATED_CATALOGS =
   buildManifestCatalogs();
 
 const GENERATED_LISTS =
-  buildListCatalogs();
+  buildListCatalogs()
+    .slice(0,10);
 
 console.log(
   "LISTS:",
@@ -419,7 +420,10 @@ res.json({
     "series"
   ],
 
-  catalogs: GENERATED_CATALOGS
+  catalogs: [
+  ...GENERATED_CATALOGS,
+  ...GENERATED_LISTS
+]
 
 });
 
