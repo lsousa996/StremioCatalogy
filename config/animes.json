@@ -1,80 +1,80 @@
 [
   {
-    "name": "populares",
-    "user": "zebus",
-    "slug": "anime-airing",
-    "default": true
-  },
-  {
-    "name": "trending",
-    "user": "zebus",
-    "slug": "anime-airing",
-    "default": false
-  },
-  {
-    "name": "destaques",
-    "user": "snoak",
-    "slug": "top-anime-series",
+    "name": "acao",
+    "user": "cont90",
+    "slug": "top-action-anime",
     "default": false
   },
   {
     "name": "crunchyroll",
-    "user": "snoak",
-    "slug": "crunchyroll-anime",
+    "user": "solo_streaming",
+    "slug": "crunchyroll-shows",
     "default": false
   },
   {
-    "name": "top-myanimelist",
-    "user": "snoak",
-    "slug": "top-myanimelist-anime",
-    "default": false
-  },
-  {
-    "name": "filmes",
-    "user": "sternbear2",
-    "slug": "anime-movies",
-    "default": false
-  },
-  {
-    "name": "acao",
-    "user": "linvo",
-    "slug": "action-popular-anime",
+    "name": "destaques",
+    "user": "solo_streaming",
+    "slug": "best-anime-shows-mal-710-ja65sonhz1",
     "default": false
   },
   {
     "name": "donghua",
-    "user": "snoak",
-    "slug": "popular-donghua",
+    "user": "axee4",
+    "slug": "donghua",
     "default": false
   },
   {
     "name": "ecchi",
-    "user": "snoak",
-    "slug": "popular-ecchi",
+    "user": "plsharevme",
+    "slug": "anime-ecchi",
+    "default": false
+  },
+  {
+    "name": "filmes",
+    "user": "linvo",
+    "slug": "anime-movies-new",
     "default": false
   },
   {
     "name": "isekai",
-    "user": "hdlists",
-    "slug": "isekai-anime",
+    "user": "axee4",
+    "slug": "anime-isekai",
     "default": false
   },
   {
+    "name": "populares",
+    "user": "skapytek",
+    "slug": "all-animes-shows",
+    "default": true
+  },
+  {
     "name": "seinen",
-    "user": "snoak",
-    "slug": "popular-seinen",
+    "user": "axee4",
+    "slug": "anime-seinen",
     "default": false
   },
   {
     "name": "shounen",
-    "user": "snoak",
-    "slug": "popular-shounen",
+    "user": "axee4",
+    "slug": "anime-hounen",
     "default": false
   },
   {
     "name": "slice-of-life",
-    "user": "snoak",
-    "slug": "popular-slice-of-life",
+    "user": "axee4",
+    "slug": "anime-slice-of-life",
+    "default": false
+  },
+  {
+    "name": "top-myanimelist",
+    "user": "solo_streaming",
+    "slug": "myanimelist-top-rated",
+    "default": false
+  },
+  {
+    "name": "trending",
+    "user": "moafew21",
+    "slug": "trending-anime",
     "default": false
   }
 ]
