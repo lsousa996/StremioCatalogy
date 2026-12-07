@@ -1,17 +1,87 @@
 [
   {
-    "group": "desenhos",
+    "group": "desenhos-animados",
     "name": "lista-completa",
-    "user": "techtitus",
-    "slug": "cartoon-network",
+    "user": "cardinal-syn",
+    "slug": "cartoons",
     "default": true
   },
   {
-    "group": "filmes",
+    "group": "desenhos-animados",
+    "name": "populares",
+    "user": "coreycooper",
+    "slug": "childrens-shows",
+    "default": false
+  },
+  {
+    "group": "desenhos-animados",
+    "name": "lancamentos",
+    "user": "iamscallywag",
+    "slug": "latest-animation-cartoons",
+    "default": false
+  },
+  {
+    "group": "desenhos-animados",
+    "name": "classicos",
+    "user": "21pixels",
+    "slug": "og-cartoons",
+    "default": false
+  },
+  {
+    "group": "desenhos-animados",
+    "name": "anos-2000",
+    "user": "p1ratepaul",
+    "slug": "00s-cartoons",
+    "default": false
+  },
+  {
+    "group": "desenhos-animados",
+    "name": "anos-90",
+    "user": "p1ratepaul",
+    "slug": "90s-cartoons",
+    "default": false
+  },
+  {
+    "group": "filmes-infantis",
     "name": "lista-completa",
-    "user": "notamongo5",
-    "slug": "family-new",
+    "user": "rasenringu",
+    "slug": "animated-movies",
     "default": true
+  },
+  {
+    "group": "filmes-infantis",
+    "name": "trending",
+    "user": "snoak",
+    "slug": "trending-kids-movies",
+    "default": false
+  },
+  {
+    "group": "filmes-infantis",
+    "name": "lancamentos",
+    "user": "mazzanzl",
+    "slug": "latest-childrens-animation-movies",
+    "default": false
+  },
+  {
+    "group": "filmes-infantis",
+    "name": "populares",
+    "user": "mdblist-t2ha03",
+    "slug": "best-children-movies",
+    "default": false
+  },
+  {
+    "group": "filmes-infantis",
+    "name": "animacoes",
+    "user": "paperarmour",
+    "slug": "animation-and-kids-movies",
+    "default": false
+  },
+  {
+    "group": "filmes-infantis",
+    "name": "natal",
+    "user": "jukebox8786",
+    "slug": "no%C3%ABl-kids-films",
+    "default": false
   },
   {
     "group": "studios",
@@ -19,5 +89,82 @@
     "user": "techtitus",
     "slug": "nickelodeon",
     "default": true
+  },
+  {
+    "group": "studios",
+    "name": "disney-channel",
+    "user": "awesomeaustn",
+    "slug": "disney-channel-shows",
+    "default": false
+  },
+  {
+    "group": "studios",
+    "name": "cartoon-network",
+    "user": "techtitus",
+    "slug": "cartoon-network",
+    "default": false
+  },
+  {
+    "group": "studios",
+    "name": "pixar",
+    "user": "wheezer0610",
+    "slug": "pixar",
+    "default": false
+  },
+  {
+    "group": "studios",
+    "name": "walt-disney",
+    "user": "tubeman",
+    "slug": "walt-disney-animation-studios",
+    "default": false
+  },
+  {
+    "group": "studios",
+    "name": "dreamworks",
+    "user": "wheezer0610",
+    "slug": "dreamworks",
+    "default": false
+  },
+  {
+    "group": "studios",
+    "name": "sony-pictures",
+    "user": "wheezer0610",
+    "slug": "sony-pictures-animation",
+    "default": false
+  },
+  {
+    "group": "studios",
+    "name": "warner-bros",
+    "user": "restjack",
+    "slug": "warner-bros-animation",
+    "default": false
+  },
+  {
+    "group": "studios",
+    "name": "marvel",
+    "user": "jarvis-14749120",
+    "slug": "marvel-animated-tv-shows",
+    "default": false
+  },
+  {
+    "group": "studios",
+    "name": "illumination",
+    "user": "wheezer0610",
+    "slug": "illumination-entertainment",
+    "default": false
+  },
+  {
+    "group": "studios",
+    "name": "blue-sky",
+    "user": "wheezer0610",
+    "slug": "blue-sky",
+    "default": false
+  },
+  {
+    "group": "studios",
+    "name": "aardman",
+    "user": "wheezer0610",
+    "slug": "aardman",
+    "default": false
   }
 ]
