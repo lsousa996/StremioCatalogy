@@ -1,6 +1,98 @@
 [
-  { "name": "marvel", "user": "jarvis-14749120", "slug": "marvel-universe", "default": true },
-  { "name": "dc-universe", "user": "jarvis-14749120", "slug": "dc-universe", "default": false },
-  { "name": "batman", "user": "jarvis-14749120", "slug": "batman", "default": false },
-  { "name": "superman", "user": "jarvis-14749120", "slug": "superman", "default": false }
+  {
+    "name": "marvel",
+    "user": "jarvis-14749120",
+    "slug": "marvel-universe",
+    "default": true
+  },
+  {
+    "name": "dc-universe",
+    "user": "jarvis-14749120",
+    "slug": "dc-universe",
+    "default": false
+  },
+  {
+    "name": "batman",
+    "user": "jarvis-14749120",
+    "slug": "batman",
+    "default": false
+  },
+  {
+    "name": "superman",
+    "user": "jarvis-14749120",
+    "slug": "superman",
+    "default": false
+  },
+  {
+    "name": "x-men-universe",
+    "user": "jarvis-14749120",
+    "slug": "x-men-universe",
+    "default": false
+  },
+  {
+    "name": "homem-aranha",
+    "user": "jarvis-14749120",
+    "slug": "spider-man",
+    "default": false
+  },
+  {
+    "name": "harry-potter",
+    "user": "jarvis-14749120",
+    "slug": "wizarding-world",
+    "default": false
+  },
+  {
+    "name": "senhor-dos-aneis",
+    "user": "jarvis-14749120",
+    "slug": "middle-earth",
+    "default": false
+  },
+  {
+    "name": "star-wars",
+    "user": "jarvis-14749120",
+    "slug": "star-wars",
+    "default": false
+  },
+  {
+    "name": "piratas-do-caribe",
+    "user": "jarvis-14749120",
+    "slug": "pirates-of-the-caribbean",
+    "default": false
+  },
+  {
+    "name": "jack-ryan",
+    "user": "jarvis-14749120",
+    "slug": "jack-ryan",
+    "default": false
+  },
+  {
+    "name": "transformers",
+    "user": "jarvis-14749120",
+    "slug": "transformers",
+    "default": false
+  },
+  {
+    "name": "planeta-dos-macacos",
+    "user": "jarvis-14749120",
+    "slug": "planet-of-the-apes",
+    "default": false
+  },
+  {
+    "name": "jurassic-park",
+    "user": "jarvis-14749120",
+    "slug": "jurassic-park",
+    "default": false
+  },
+  {
+    "name": "velozes-e-furiosos",
+    "user": "jarvis-14749120",
+    "slug": "fast-and-furious",
+    "default": false
+  },
+  {
+    "name": "exterminador-do-futuro",
+    "user": "jarvis-14749120",
+    "slug": "terminator",
+    "default": false
+  }
 ]
