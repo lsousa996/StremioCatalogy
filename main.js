@@ -139,10 +139,6 @@ function getDefaultCatalog(
 
 }
 
-function findCatalogById(
-  catalogId
-) {
-
 function findCatalogByName(
   category,
   group,
@@ -150,10 +146,7 @@ function findCatalogByName(
 ) {
 
   const entries =
-  CONFIG[
-    category
-      .toLowerCase()
-  ];
+    CONFIG[category];
 
   if (!entries) {
     return null;
@@ -166,6 +159,10 @@ function findCatalogByName(
   );
 
 }
+
+function findCatalogById(
+  catalogId
+) {
 
 console.log(
   findCatalogByName(
