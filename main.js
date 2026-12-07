@@ -194,6 +194,11 @@ const GENERATED_FEATURED =
   buildFeaturedCatalogs();
 
 console.log(
+  "FEATURED:",
+  GENERATED_FEATURED
+);
+
+console.log(
   GENERATED_FEATURED
 );
 
