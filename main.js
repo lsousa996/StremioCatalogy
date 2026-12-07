@@ -141,7 +141,32 @@ function getDefaultCatalog(
 
 function findCatalogById(
   catalogId
+) 
+
+function findCatalogByName(
+  category,
+  group,
+  name
 ) {
+
+  const entries =
+    CONFIG[
+      category
+    ];
+
+  if (!entries) {
+    return null;
+  }
+
+  return entries.find(
+    item =>
+      item.group === group &&
+      item.name === name
+  );
+
+}
+
+{
 
   const parts =
     catalogId.split("-");
@@ -180,6 +205,13 @@ function findCatalogById(
 
 }
 
+console.log(
+  findCatalogByName(
+    "movie",
+    "Populares",
+    "Top IMDb"
+  )
+);
 
 console.log(
   getDefaultCatalog(
