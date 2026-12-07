@@ -1,17 +1,37 @@
 [
   {
-    "group": "Todos",
-    "name": "Lista Completa",
+    "group": "todos",
+    "name": "lista-completa",
     "user": "hboinay",
     "slug": "all-series",
     "default": true
   },
-
   {
-  "group": "Populares",
-  "name": "Trending",
-  "user": "hboinay",
-  "slug": "trending-series",
-  "default": true
-}
+    "group": "populares",
+    "name": "trending",
+    "user": "hboinay",
+    "slug": "trending-series",
+    "default": true
+  },
+  {
+    "group": "populares",
+    "name": "top-imdb",
+    "user": "snoak",
+    "slug": "imdb-top-250-shows",
+    "default": false
+  },
+  {
+    "group": "generos",
+    "name": "acao",
+    "user": "snoak",
+    "slug": "action-shows",
+    "default": true
+  },
+  {
+    "group": "streaming",
+    "name": "netflix",
+    "user": "garycrawfordgc",
+    "slug": "netflix-shows",
+    "default": true
+  }
 ]
