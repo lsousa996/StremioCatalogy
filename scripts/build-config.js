@@ -22,6 +22,7 @@ const rows =
   xlsx.utils.sheet_to_json(
     worksheet,
     {
+      range: 2,
       defval: ""
     }
   );
