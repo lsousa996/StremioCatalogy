@@ -1,98 +1,114 @@
 [
   {
-    "name": "apple-tv-plus-filmes",
-    "user": "snoak",
-    "slug": "latest-apple-tv-plus-movies",
-    "default": false
-  },
-  {
-    "name": "apple-tv-plus-series",
-    "user": "snoak",
-    "slug": "latest-apple-tv-plus-tv-shows",
-    "default": false
-  },
-  {
-    "name": "disney-plus-filmes",
-    "user": "garycrawfordgc",
-    "slug": "disney-movies",
-    "default": false
-  },
-  {
-    "name": "disney-plus-series",
-    "user": "garycrawfordgc",
-    "slug": "disney-shows",
-    "default": false
-  },
-  {
-    "name": "globoplay-filmes",
-    "user": "gustavoddsc",
-    "slug": "globoplay-movies",
-    "default": false
-  },
-  {
-    "name": "globoplay-series",
-    "user": "gustavoddsc",
-    "slug": "globoplay-series",
-    "default": false
-  },
-  {
-    "name": "hbo-max-filmes",
-    "user": "snoak",
-    "slug": "latest-max-movies",
-    "default": false
-  },
-  {
-    "name": "hbo-max-series",
-    "user": "garycrawfordgc",
-    "slug": "hbo-shows",
-    "default": false
-  },
-  {
-    "name": "hulu-filmes",
-    "user": "garycrawfordgc",
-    "slug": "hulu-movies",
-    "default": false
-  },
-  {
-    "name": "hulu-series",
-    "user": "garycrawfordgc",
-    "slug": "hulu-shows",
-    "default": false
-  },
-  {
     "name": "netflix-filmes",
+    "displayName": "Netflix Filmes",
     "user": "garycrawfordgc",
     "slug": "netflix-movies",
     "default": true
   },
   {
     "name": "netflix-series",
+    "displayName": "Netflix Séries",
     "user": "garycrawfordgc",
     "slug": "netflix-shows",
     "default": false
   },
   {
-    "name": "paramount-plus-filmes",
-    "user": "snoak",
-    "slug": "latest-paramount-plus-movies",
+    "name": "disney-plus-filmes",
+    "displayName": "Disney+ Filmes",
+    "user": "garycrawfordgc",
+    "slug": "disney-movies",
     "default": false
   },
   {
-    "name": "paramount-plus-series",
+    "name": "disney-plus-series",
+    "displayName": "Disney+ Séries",
+    "user": "garycrawfordgc",
+    "slug": "disney-shows",
+    "default": false
+  },
+  {
+    "name": "hbo-max-filmes",
+    "displayName": "Hbo Max Filmes",
     "user": "snoak",
-    "slug": "latest-paramount-plus-tv-shows",
+    "slug": "latest-max-movies",
+    "default": false
+  },
+  {
+    "name": "hbo-max-series",
+    "displayName": "Hbo Max Séries",
+    "user": "garycrawfordgc",
+    "slug": "hbo-shows",
     "default": false
   },
   {
     "name": "prime-video-filmes",
+    "displayName": "Prime Vídeo Filmes",
     "user": "garycrawfordgc",
     "slug": "amazon-prime-movies",
     "default": false
   },
   {
     "name": "prime-video-series",
+    "displayName": "Prime Vídeo Séries",
     "user": "garycrawfordgc",
     "slug": "amazon-prime-shows",
+    "default": false
+  },
+  {
+    "name": "apple-tv-plus-filmes",
+    "displayName": "Apple Tv Filmes",
+    "user": "snoak",
+    "slug": "latest-apple-tv-plus-movies",
+    "default": false
+  },
+  {
+    "name": "apple-tv-plus-series",
+    "displayName": "Apple Tv Séries",
+    "user": "snoak",
+    "slug": "latest-apple-tv-plus-tv-shows",
+    "default": false
+  },
+  {
+    "name": "globoplay-filmes",
+    "displayName": "Globoplay Filmes",
+    "user": "gustavoddsc",
+    "slug": "globoplay-movies",
+    "default": false
+  },
+  {
+    "name": "globoplay-series",
+    "displayName": "Globoplay Séries",
+    "user": "gustavoddsc",
+    "slug": "globoplay-series",
+    "default": false
+  },
+  {
+    "name": "hulu-filmes",
+    "displayName": "Hulu Filmes",
+    "user": "garycrawfordgc",
+    "slug": "hulu-movies",
+    "default": false
+  },
+  {
+    "name": "hulu-series",
+    "displayName": "Hulu Séries",
+    "user": "garycrawfordgc",
+    "slug": "hulu-shows",
+    "default": false
+  },
+  {
+    "name": "paramount-plus-filmes",
+    "displayName": "Paramount+ Filmes",
+    "user": "snoak",
+    "slug": "latest-paramount-plus-movies",
+    "default": false
+  },
+  {
+    "name": "paramount-plus-series",
+    "displayName": "Paramount+ Séries",
+    "user": "snoak",
+    "slug": "latest-paramount-plus-tv-shows",
     "default": false
   }
 ]
