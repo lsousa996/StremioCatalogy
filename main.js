@@ -394,6 +394,10 @@ console.log(
   `https://api.mdblist.com/lists/${dynamicCatalog.user}/${dynamicCatalog.slug}/items?apikey=${MDBLIST_API_KEY}&limit=100`;
 
 console.log(
+  endpoint
+);
+    
+console.log(
   "USING CONFIG:",
   dynamicCatalog.user,
   dynamicCatalog.slug
