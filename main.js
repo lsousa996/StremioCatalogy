@@ -32,7 +32,7 @@ function loadConfig() {
   "animes.json",
   "streaming.json",
   "franquias.json",
-  "k-drama.json",
+  "kdrama.json",
   "infantil.json"
 ];
 
