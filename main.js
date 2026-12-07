@@ -389,6 +389,27 @@ console.log(
         catalogName
       );
 
+console.log(
+  "ID:",
+  req.params.id
+);
+
+console.log(
+  "CATEGORY:",
+  category
+);
+
+console.log(
+  "CATALOG:",
+  catalogName
+);
+
+console.log(
+  "FOUND:",
+  catalog
+);
+
+    
     if (!catalog) {
 
       return res.json({
