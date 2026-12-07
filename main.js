@@ -450,7 +450,10 @@ res.json({
     "series"
   ],
 
- catalogs: GENERATED_CATALOGS
+catalogs: [
+  ...GENERATED_CATALOGS,
+  ...GENERATED_FEATURED
+]
 
 });
 
