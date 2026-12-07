@@ -244,7 +244,6 @@ return entries.find(
   
 }
 
-
 /*
 |--------------------------------------------------------------------------
 | CACHE HELPERS
@@ -389,6 +388,26 @@ res.json({
 | CATÁLOGOS
 |--------------------------------------------------------------------------
 */
+
+app.get(
+  "/groups/:category.json",
+  (req, res) => {
+
+    const {
+      category
+    } = req.params;
+
+    return res.json({
+
+      groups:
+        getGroups(
+          category
+        )
+
+    });
+
+  }
+);
 
 app.get(
   "/options/:category/:group.json",
