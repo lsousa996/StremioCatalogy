@@ -1,0 +1,6 @@
+[
+  { "name": "marvel", "user": "jarvis-14749120", "slug": "marvel-universe", "default": true },
+  { "name": "dc-universe", "user": "jarvis-14749120", "slug": "dc-universe", "default": false },
+  { "name": "batman", "user": "jarvis-14749120", "slug": "batman", "default": false },
+  { "name": "superman", "user": "jarvis-14749120", "slug": "superman", "default": false }
+]
