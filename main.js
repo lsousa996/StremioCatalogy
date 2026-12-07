@@ -160,6 +160,68 @@ function findCatalogByName(
 
 }
 
+function getCatalogOptions(
+  category,
+  group
+) {
+
+  const entries =
+    CONFIG[category];
+
+  if (!entries) {
+    return [];
+  }
+
+  return entries
+    .filter(
+      item =>
+        item.group === group
+    )
+    .map(
+      item => ({
+        name: item.name,
+        user: item.user,
+        slug: item.slug,
+        default: item.default
+      })
+    );
+
+}
+
+console.log(
+  getCatalogOptions(
+    "movie",
+    "populares"
+  )
+);
+
+function getGroups(
+  category
+) {
+
+  const entries =
+    CONFIG[category];
+
+  if (!entries) {
+    return [];
+  }
+
+  return [
+    ...new Set(
+      entries.map(
+        item => item.group
+      )
+    )
+  ];
+
+}
+
+console.log(
+  getGroups(
+    "movie"
+  )
+);
+
 function findCatalogById(
   catalogId
 ) {
