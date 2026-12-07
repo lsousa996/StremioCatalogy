@@ -148,8 +148,54 @@ function buildListCatalogs() {
 
 }
 
+function buildFeaturedCatalogs() {
+
+  const catalogs = [];
+
+  Object.entries(
+    CONFIG
+  ).forEach(
+    ([category, entries]) => {
+
+      entries
+        .filter(
+          item =>
+            item.featured === true
+        )
+        .forEach(
+          item => {
+
+            catalogs.push({
+
+              type: category,
+
+              id:
+                `${category}-${item.name}`,
+
+              name:
+                item.name
+
+            });
+
+          }
+        );
+
+    }
+  );
+
+  return catalogs;
+
+}
+
 const GENERATED_CATALOGS =
   buildManifestCatalogs();
+
+const GENERATED_FEATURED =
+  buildFeaturedCatalogs();
+
+console.log(
+  GENERATED_FEATURED
+);
 
 function getDefaultCatalog(
   category,
