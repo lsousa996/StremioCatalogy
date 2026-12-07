@@ -254,10 +254,10 @@ res.json({
 
   version: "1.0.0",
 
-  name: "Anime Hub",
+  name: "Filmax Catalogs",
 
   description:
-    "Anime catalogs powered by MDBList",
+    "MDBList powered movie, series, anime and streaming catalogs",
 
   logo:
     "https://raw.githubusercontent.com/stremio/stremio-art/main/Anime/logo.png",
