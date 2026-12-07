@@ -114,8 +114,50 @@ function buildManifestCatalogs() {
 
 }
 
+function buildListCatalogs() {
+
+  const catalogs = [];
+
+  Object.entries(
+    CONFIG
+  ).forEach(
+    ([category, entries]) => {
+
+      entries.forEach(
+        entry => {
+
+          catalogs.push({
+
+            type: category,
+
+            id:
+              `${category}-${entry.name}`,
+
+            name:
+              entry.name
+
+          });
+
+        }
+      );
+
+    }
+  );
+
+  return catalogs;
+
+}
+
 const GENERATED_CATALOGS =
   buildManifestCatalogs();
+
+const GENERATED_LISTS =
+  buildListCatalogs();
+
+console.log(
+  GENERATED_LISTS
+    .slice(0,5)
+);
 
 function getDefaultCatalog(
   category,
