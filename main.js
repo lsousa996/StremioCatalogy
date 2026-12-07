@@ -195,13 +195,34 @@ function findCatalog(
     CONFIG[category];
 
   if (!entries) {
+    console.log(
+      "CATEGORY NOT FOUND:",
+      category
+    );
     return null;
   }
 
+  console.log(
+    "SEARCH:",
+    category,
+    catalogName
+  );
+
+  console.log(
+    "AVAILABLE:",
+    entries.map(
+      item => item.name
+    )
+  );
+
   return entries.find(
     item =>
-      item.name ===
+      item.name
+        .trim()
+        .toLowerCase() ===
       catalogName
+        .trim()
+        .toLowerCase()
   );
 
 }
