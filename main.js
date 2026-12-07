@@ -376,16 +376,6 @@ app.get("/catalog/:type/:id.json", async (req, res) => {
     findCatalogById(
       req.params.id
     );
-
-console.log(
-  "REQUEST:",
-  req.params.id
-);
-
-console.log(
-  "DYNAMIC:",
-  dynamicCatalog
-);
   
  if (!dynamicCatalog) {
     return res.json({
@@ -398,27 +388,12 @@ console.log(
     const endpoint =
   `https://api.mdblist.com/lists/${dynamicCatalog.user}/${dynamicCatalog.slug}/items?apikey=${MDBLIST_API_KEY}&limit=100`;
 
-console.log(
-  endpoint
-);
-    
-console.log(
-  "USING CONFIG:",
-  dynamicCatalog?.user,
-  dynamicCatalog?.slug
-);
-    
+
     const response =
       await fetch(endpoint);
 
     const data =
   await response.json();
-
-    console.log(
-  "MDBLIST:",
-  dynamicCatalog.user,
-  dynamicCatalog.slug
-);
 
 console.log(
   "MOVIES:",
