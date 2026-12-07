@@ -146,9 +146,7 @@ function findCatalogByName(
 ) {
 
   const entries =
-  CONFIG[
-    category
-  ];
+    CONFIG[category];
 
   if (!entries) {
     return null;
@@ -166,14 +164,6 @@ function findCatalogById(
   catalogId
 ) {
 
-console.log(
-  findCatalogByName(
-    "movie",
-    "Populares",
-    "Top IMDb"
-  )
-);
-  
   const parts =
     catalogId.split("-");
 
@@ -185,20 +175,11 @@ console.log(
 
   const entries =
     CONFIG[category];
-  ];
 
   if (!entries) {
     return null;
   }
 
-  console.log(
-  findCatalogByName(
-    "movie",
-    "Populares",
-    "Top IMDb"
-  )
-);
-  
   const normalizedGroup =
     group.replace(
       /-/g,
@@ -209,29 +190,12 @@ console.log(
     item =>
       item.group
         .toLowerCase()
-        .replace(
-          /\s+/g,
-          " "
-        ) ===
-        normalizedGroup
-          .toLowerCase() &&
+        .replace(/\s+/g, " ")
+        === normalizedGroup.toLowerCase() &&
       item.default === true
   );
 
 }
-
-console.log(
-  getDefaultCatalog(
-    "anime",
-    "Populares"
-  )
-);
-
-console.log(
-  findCatalogById(
-    "series-populares"
-  )
-);
 
 const CATALOGS = [
   {
