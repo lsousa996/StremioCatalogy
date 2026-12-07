@@ -195,101 +195,9 @@ console.log(
   GENERATED_FEATURED
 );
 
-function getDefaultCatalog(
-  category,
-  group
-) {
-
-  const entries =
-  CONFIG[
-    category
-  ];
-
-  if (!entries) {
-    return null;
-  }
-
-  return entries.find(
-    item =>
-      item.group === group &&
-      item.default === true
-  );
-
-}
-
-function findCatalogByName(
-  category,
-  group,
-  name
-) {
-
-  const entries =
-    CONFIG[category];
-
-  if (!entries) {
-    return null;
-  }
-
-  return entries.find(
-    item =>
-      item.group === group &&
-      item.name === name
-  );
-
-}
-
-function getCatalogOptions(
-  category,
-  group
-) {
-
-  const entries =
-    CONFIG[category];
-
-  if (!entries) {
-    return [];
-  }
-
-  return entries
-    .filter(
-      item =>
-        item.group === group
-    )
-    .map(
-      item => ({
-        name: item.name,
-        user: item.user,
-        slug: item.slug,
-        default: item.default
-      })
-    );
-
-}
-
-function getGroups(
-  category
-) {
-
-  const entries =
-    CONFIG[category];
-
-  if (!entries) {
-    return [];
-  }
-
-  return [
-    ...new Set(
-      entries.map(
-        item => item.group
-      )
-    )
-  ];
-
-}
-
 function findCatalog(
   category,
-  name
+  catalogName
 ) {
 
   const entries =
@@ -301,7 +209,8 @@ function findCatalog(
 
   return entries.find(
     item =>
-      item.name === name
+      item.name ===
+      catalogName
   );
 
 }
@@ -312,34 +221,6 @@ console.log(
     "top-imdb"
   )
 );
-
-function findCatalogById(
-  catalogId
-) {
-
-  const parts =
-    catalogId.split("-");
-
-  const category =
-    parts.shift();
-
-  const group =
-    parts.join("-");
-
-  const entries =
-    CONFIG[category];
-
-  if (!entries) {
-    return null;
-  }
-
-return entries.find(
-  item =>
-    item.group === group &&
-    item.default === true
-);
-  
-}
 
 /*
 |--------------------------------------------------------------------------
