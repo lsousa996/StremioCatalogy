@@ -1,0 +1,10 @@
+[
+  { "name": "netflix-filmes", "user": "filmaxcortes", "slug": "netflix", "default": true },
+  { "name": "netflix-series", "user": "garycrawfordgc", "slug": "netflix-shows", "default": false },
+  { "name": "disney-plus-filmes", "user": "hdlists", "slug": "disney-movies", "default": false },
+  { "name": "disney-plus-series", "user": "garycrawfordgc", "slug": "disney-shows", "default": false },
+  { "name": "hbo-max-filmes", "user": "hdlists", "slug": "hbo-movies", "default": false },
+  { "name": "hbo-max-series", "user": "garycrawfordgc", "slug": "hbo-shows", "default": false },
+  { "name": "prime-video-filmes", "user": "hdlists", "slug": "amazon-prime-movies", "default": false },
+  { "name": "prime-video-series", "user": "garycrawfordgc", "slug": "amazon-prime-shows", "default": false }
+]
