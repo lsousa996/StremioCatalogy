@@ -390,6 +390,28 @@ res.json({
 |--------------------------------------------------------------------------
 */
 
+app.get(
+  "/options/:category/:group.json",
+  (req, res) => {
+
+    const {
+      category,
+      group
+    } = req.params;
+
+    return res.json({
+
+      options:
+        getCatalogOptions(
+          category,
+          group
+        )
+
+    });
+
+  }
+);
+
 app.get("/catalog/:type/:id.json", async (req, res) => {
 
   const dynamicCatalog =
