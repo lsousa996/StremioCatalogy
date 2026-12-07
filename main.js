@@ -166,6 +166,14 @@ function findCatalogByName(
 
 }
 
+console.log(
+  findCatalogByName(
+    "movie",
+    "Populares",
+    "Top IMDb"
+  )
+);
+  
   const parts =
     catalogId.split("-");
 
@@ -202,14 +210,6 @@ function findCatalogByName(
   );
 
 }
-
-console.log(
-  findCatalogByName(
-    "movie",
-    "Populares",
-    "Top IMDb"
-  )
-);
 
 console.log(
   getDefaultCatalog(
