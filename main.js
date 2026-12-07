@@ -404,6 +404,22 @@ console.log(
 
     const data =
   await response.json();
+
+    console.log(
+  "MDBLIST:",
+  dynamicCatalog.user,
+  dynamicCatalog.slug
+);
+
+console.log(
+  "MOVIES:",
+  data.movies?.length || 0
+);
+
+console.log(
+  "SHOWS:",
+  data.shows?.length || 0
+);
     
 const items = [
   ...(data.movies || []),
