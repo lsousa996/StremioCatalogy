@@ -418,17 +418,50 @@ app.get("/catalog/:type/:id.json", async (req, res) => {
     findCatalogById(
       req.params.id
     );
-  
+
+  const selectedList =
+  req.query.list;
+
+let activeCatalog =
+  dynamicCatalog;
+
+
  if (!dynamicCatalog) {
     return res.json({
       metas: []
     });
   }
 
+if (
+  selectedList &&
+  dynamicCatalog
+) {
+
+  const category =
+    req.params.id
+      .split("-")[0];
+
+  const group =
+    dynamicCatalog.group;
+
+  const selected =
+    findCatalogByName(
+      category,
+      group,
+      selectedList
+    );
+
+  if (selected) {
+    activeCatalog =
+      selected;
+  }
+
+}
+  
   try {
 
     const endpoint =
-  `https://api.mdblist.com/lists/${dynamicCatalog.user}/${dynamicCatalog.slug}/items?apikey=${MDBLIST_API_KEY}&limit=100`;
+  `https://api.mdblist.com/lists/${activeCatalog.user}/${activeCatalog.slug}/items?apikey=${MDBLIST_API_KEY}&limit=100`;
 
 
     const response =
