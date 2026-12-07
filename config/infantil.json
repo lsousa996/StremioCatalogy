@@ -1,86 +1,100 @@
 [
   {
-    "name": "aardman",
-    "user": "wheezer0610",
-    "slug": "aardman",
-    "default": false
-  },
-  {
-    "name": "blue-sky",
-    "user": "wheezer0610",
-    "slug": "blue-sky",
-    "default": false
-  },
-  {
-    "name": "cartoon-network",
-    "user": "techtitus",
-    "slug": "cartoon-network",
-    "default": false
-  },
-  {
     "name": "desenhos-animados",
+    "displayName": "Desenhos Animados",
     "user": "cardinal-syn",
     "slug": "cartoons",
     "default": true
   },
   {
-    "name": "disney-channel",
-    "user": "awesomeaustn",
-    "slug": "disney-channel-shows",
-    "default": false
-  },
-  {
-    "name": "dreamworks",
-    "user": "wheezer0610",
-    "slug": "dreamworks",
-    "default": false
-  },
-  {
     "name": "filmes-animados",
+    "displayName": "Filmes Animados",
     "user": "iheartelijah",
     "slug": "animated-movies",
     "default": false
   },
   {
-    "name": "illumination",
-    "user": "wheezer0610",
-    "slug": "illumination-entertainment",
-    "default": false
-  },
-  {
-    "name": "marvel",
-    "user": "jarvis-14749120",
-    "slug": "marvel-animated-tv-shows",
-    "default": false
-  },
-  {
     "name": "nickelodeon",
+    "displayName": "Nickelodeon",
     "user": "techtitus",
     "slug": "nickelodeon",
     "default": false
   },
   {
+    "name": "disney-channel",
+    "displayName": "Disney Channel",
+    "user": "awesomeaustn",
+    "slug": "disney-channel-shows",
+    "default": false
+  },
+  {
+    "name": "cartoon-network",
+    "displayName": "Cartoon Network",
+    "user": "techtitus",
+    "slug": "cartoon-network",
+    "default": false
+  },
+  {
     "name": "pixar",
+    "displayName": "Pixar",
     "user": "wheezer0610",
     "slug": "pixar",
     "default": false
   },
   {
-    "name": "sony-pictures",
-    "user": "wheezer0610",
-    "slug": "sony-pictures-animation",
-    "default": false
-  },
-  {
     "name": "walt-disney",
+    "displayName": "Walt Disney",
     "user": "tubeman",
     "slug": "walt-disney-animation-studios",
     "default": false
   },
   {
+    "name": "dreamworks",
+    "displayName": "Dreamworks",
+    "user": "wheezer0610",
+    "slug": "dreamworks",
+    "default": false
+  },
+  {
+    "name": "sony-pictures",
+    "displayName": "Sony Pictures",
+    "user": "wheezer0610",
+    "slug": "sony-pictures-animation",
+    "default": false
+  },
+  {
     "name": "warner-bros",
+    "displayName": "Warner Bros",
     "user": "restjack",
     "slug": "warner-bros-animation",
+    "default": false
+  },
+  {
+    "name": "marvel",
+    "displayName": "Marvel",
+    "user": "jarvis-14749120",
+    "slug": "marvel-animated-tv-shows",
+    "default": false
+  },
+  {
+    "name": "illumination",
+    "displayName": "Illumination",
+    "user": "wheezer0610",
+    "slug": "illumination-entertainment",
+    "default": false
+  },
+  {
+    "name": "blue-sky",
+    "displayName": "Blue Sky",
+    "user": "wheezer0610",
+    "slug": "blue-sky",
+    "default": false
+  },
+  {
+    "name": "aardman",
+    "displayName": "Aardman",
+    "user": "wheezer0610",
+    "slug": "aardman",
     "default": false
   }
 ]
