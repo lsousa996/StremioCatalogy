@@ -188,6 +188,12 @@ console.log(
   )
 );
 
+console.log(
+  findCatalogById(
+    "series-populares"
+  )
+);
+
 const CATALOGS = [
   {
     type: "Anime",
