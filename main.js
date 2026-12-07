@@ -260,7 +260,7 @@ res.json({
     "MDBList powered movie, series, anime and streaming catalogs",
 
   logo:
-    "https://raw.githubusercontent.com/stremio/stremio-art/main/Anime/logo.png",
+    "https://raw.githubusercontent.com/lsousa996/StremioCatalogy/main/assets/logotipo.png",
 
   resources: [
     "catalog",
