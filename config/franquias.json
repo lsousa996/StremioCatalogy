@@ -1,98 +1,114 @@
 [
   {
-    "name": "batman",
-    "user": "moafew21",
-    "slug": "world-of-batman",
-    "default": false
-  },
-  {
-    "name": "dc-universe",
-    "user": "andyhawks",
-    "slug": "universe-dc-extended-universe",
-    "default": false
-  },
-  {
-    "name": "exterminador-do-futuro",
-    "user": "andyhawks",
-    "slug": "universe-the-terminator",
-    "default": false
-  },
-  {
-    "name": "harry-potter",
-    "user": "thebirdod",
-    "slug": "harry-potter-collection",
-    "default": false
-  },
-  {
-    "name": "homem-aranha",
-    "user": "magicnorris",
-    "slug": "spider-man-collection",
-    "default": false
-  },
-  {
-    "name": "jack-ryan",
-    "user": "andyhawks",
-    "slug": "universe-jack-ryan",
-    "default": false
-  },
-  {
-    "name": "jurassic-park",
-    "user": "andyhawks",
-    "slug": "universe-jurassic-park",
-    "default": false
-  },
-  {
     "name": "marvel",
+    "displayName": "Marvel",
     "user": "andyhawks",
     "slug": "universe-marvel-cinematic-universe",
     "default": true
   },
   {
-    "name": "piratas-do-caribe",
+    "name": "dc-universe",
+    "displayName": "DC Universe",
     "user": "andyhawks",
-    "slug": "universe-pirates-of-the-caribbean",
+    "slug": "universe-dc-extended-universe",
     "default": false
   },
   {
-    "name": "planeta-dos-macacos",
+    "name": "batman",
+    "displayName": "Batman",
+    "user": "moafew21",
+    "slug": "world-of-batman",
+    "default": false
+  },
+  {
+    "name": "superman",
+    "displayName": "Superman",
     "user": "andyhawks",
-    "slug": "universe-planet-of-the-apes",
+    "slug": "universe-superman",
+    "default": false
+  },
+  {
+    "name": "x-men-universe",
+    "displayName": "X-Men Universe",
+    "user": "andyhawks",
+    "slug": "universe-x-men",
+    "default": false
+  },
+  {
+    "name": "homem-aranha",
+    "displayName": "Homem-Aranha",
+    "user": "magicnorris",
+    "slug": "spider-man-collection",
+    "default": false
+  },
+  {
+    "name": "harry-potter",
+    "displayName": "Harry Potter",
+    "user": "thebirdod",
+    "slug": "harry-potter-collection",
     "default": false
   },
   {
     "name": "senhor-dos-aneis",
+    "displayName": "Senhor dos Anéis",
     "user": "andyhawks",
     "slug": "universe-middle-earth",
     "default": false
   },
   {
     "name": "star-wars",
+    "displayName": "Star Wars",
     "user": "andyhawks",
     "slug": "universe-star-wars-live-action",
     "default": false
   },
   {
-    "name": "superman",
+    "name": "piratas-do-caribe",
+    "displayName": "Piratas do Caribe",
     "user": "andyhawks",
-    "slug": "universe-superman",
+    "slug": "universe-pirates-of-the-caribbean",
+    "default": false
+  },
+  {
+    "name": "jack-ryan",
+    "displayName": "Jack Ryan",
+    "user": "andyhawks",
+    "slug": "universe-jack-ryan",
     "default": false
   },
   {
     "name": "transformers",
+    "displayName": "Transformers",
     "user": "andyhawks",
     "slug": "universe-transformers",
     "default": false
   },
   {
+    "name": "planeta-dos-macacos",
+    "displayName": "Planeta dos Macacos",
+    "user": "andyhawks",
+    "slug": "universe-planet-of-the-apes",
+    "default": false
+  },
+  {
+    "name": "jurassic-park",
+    "displayName": "Jurassic Park",
+    "user": "andyhawks",
+    "slug": "universe-jurassic-park",
+    "default": false
+  },
+  {
     "name": "velozes-e-furiosos",
+    "displayName": "Velozes & Furiosos",
     "user": "thebirdod",
     "slug": "fast-and-furious-collection",
     "default": false
   },
   {
-    "name": "x-men-universe",
+    "name": "exterminador-do-futuro",
+    "displayName": "Exterminador do Futuro",
     "user": "andyhawks",
-    "slug": "universe-x-men",
+    "slug": "universe-the-terminator",
     "default": false
   }
 ]
