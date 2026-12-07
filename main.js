@@ -420,10 +420,7 @@ res.json({
     "series"
   ],
 
-  catalogs: [
-  ...GENERATED_CATALOGS,
-  ...GENERATED_LISTS
-]
+ catalogs: GENERATED_CATALOGS
 
 });
 
@@ -472,6 +469,28 @@ app.get(
           group
         )
 
+    });
+
+  }
+);
+
+app.get(
+  "/default/:category/:group.json",
+  (req, res) => {
+
+    const {
+      category,
+      group
+    } = req.params;
+
+    const catalog =
+      getDefaultCatalog(
+        category,
+        group
+      );
+
+    return res.json({
+      default: catalog
     });
 
   }
