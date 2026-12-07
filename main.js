@@ -194,6 +194,14 @@ console.log(
     return null;
   }
 
+  console.log(
+  findCatalogByName(
+    "movie",
+    "Populares",
+    "Top IMDb"
+  )
+);
+  
   const normalizedGroup =
     group.replace(
       /-/g,
