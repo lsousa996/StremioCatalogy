@@ -141,7 +141,7 @@ function getDefaultCatalog(
 
 function findCatalogById(
   catalogId
-) 
+) {
 
 function findCatalogByName(
   category,
@@ -165,8 +165,6 @@ function findCatalogByName(
   );
 
 }
-
-{
 
   const parts =
     catalogId.split("-");
