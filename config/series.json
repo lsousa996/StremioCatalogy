@@ -4,216 +4,247 @@
     "name": "lista-completa",
     "user": "hboinay",
     "slug": "all-series",
-    "default": true
+    "default": true,
+    "featured": false
   },
   {
     "group": "populares",
     "name": "trending",
     "user": "hboinay",
     "slug": "trending-series",
-    "default": true
+    "default": true,
+    "featured": true
   },
   {
     "group": "populares",
     "name": "mais-assistidos",
     "user": "snoak",
     "slug": "todays-most-popular-shows-on-television-stats",
-    "default": false
+    "default": false,
+    "featured": false
   },
   {
     "group": "populares",
     "name": "lancamentos",
     "user": "garycrawfordgc",
     "slug": "latest-tv-shows",
-    "default": false
+    "default": false,
+    "featured": false
   },
   {
     "group": "populares",
     "name": "indicados-ao-emmy",
     "user": "danypolonio33",
     "slug": "emmy-award-winners",
-    "default": false
+    "default": false,
+    "featured": false
   },
   {
     "group": "populares",
     "name": "top-imdb",
     "user": "snoak",
     "slug": "imdb-top-250-shows",
-    "default": false
+    "default": false,
+    "featured": false
   },
   {
     "group": "populares",
     "name": "rotten-tomatoes",
     "user": "linvo",
     "slug": "rotten-tomatoes-best-series",
-    "default": false
+    "default": false,
+    "featured": false
   },
   {
     "group": "generos",
     "name": "acao",
     "user": "snoak",
     "slug": "action-shows",
-    "default": true
+    "default": true,
+    "featured": false
   },
   {
     "group": "generos",
     "name": "comedia",
     "user": "garycrawfordgc",
     "slug": "comedy-shows",
-    "default": false
+    "default": false,
+    "featured": false
   },
   {
     "group": "generos",
     "name": "crime",
     "user": "garycrawfordgc",
     "slug": "crime-shows",
-    "default": false
+    "default": false,
+    "featured": false
   },
   {
     "group": "generos",
     "name": "documentarios",
     "user": "snoak",
     "slug": "latest-documentary-tv-shows",
-    "default": false
+    "default": false,
+    "featured": false
   },
   {
     "group": "generos",
     "name": "drama",
     "user": "garycrawfordgc",
     "slug": "drama-shows",
-    "default": false
+    "default": false,
+    "featured": false
   },
   {
     "group": "generos",
     "name": "espionagem",
     "user": "hboinay",
     "slug": "spy-series",
-    "default": false
+    "default": false,
+    "featured": false
   },
   {
     "group": "generos",
     "name": "esporte",
     "user": "andyhawks",
     "slug": "sports-favorites",
-    "default": false
+    "default": false,
+    "featured": false
   },
   {
     "group": "generos",
     "name": "fantasia",
     "user": "hboinay",
     "slug": "fantasy-series",
-    "default": false
+    "default": false,
+    "featured": false
   },
   {
     "group": "generos",
     "name": "ficcao-cientifica",
     "user": "garycrawfordgc",
     "slug": "sci-fi-shows",
-    "default": false
+    "default": false,
+    "featured": false
   },
   {
     "group": "generos",
     "name": "k-drama",
     "user": "an-kah",
     "slug": "popular-korean-shows",
-    "default": false
+    "default": false,
+    "featured": false
   },
   {
     "group": "generos",
     "name": "marvel",
     "user": "snoak",
     "slug": "mcu-shows",
-    "default": false
+    "default": false,
+    "featured": false
   },
   {
     "group": "generos",
     "name": "novelas",
     "user": "fpragana",
     "slug": "novelas-brasileiras",
-    "default": false
+    "default": false,
+    "featured": false
   },
   {
     "group": "generos",
     "name": "romance",
     "user": "snoak",
     "slug": "latest-romance-shows",
-    "default": false
+    "default": false,
+    "featured": false
   },
   {
     "group": "generos",
     "name": "sitcom",
     "user": "rasenringu",
     "slug": "non-animited-sitcoms",
-    "default": false
+    "default": false,
+    "featured": false
   },
   {
     "group": "generos",
     "name": "suspense",
     "user": "snoak",
     "slug": "latest-thriller-shows",
-    "default": false
+    "default": false,
+    "featured": false
   },
   {
     "group": "generos",
     "name": "terror",
     "user": "garycrawfordgc",
     "slug": "horror-shows",
-    "default": false
+    "default": false,
+    "featured": false
   },
   {
     "group": "streaming",
     "name": "netflix",
     "user": "garycrawfordgc",
     "slug": "netflix-shows",
-    "default": true
+    "default": true,
+    "featured": false
   },
   {
     "group": "streaming",
     "name": "disney+",
     "user": "garycrawfordgc",
     "slug": "disney-shows",
-    "default": false
+    "default": false,
+    "featured": false
   },
   {
     "group": "streaming",
     "name": "hbo-max",
     "user": "garycrawfordgc",
     "slug": "hbo-shows",
-    "default": false
+    "default": false,
+    "featured": false
   },
   {
     "group": "streaming",
     "name": "prime-video",
     "user": "garycrawfordgc",
     "slug": "amazon-prime-shows",
-    "default": false
+    "default": false,
+    "featured": false
   },
   {
     "group": "streaming",
     "name": "apple-tv+",
     "user": "snoak",
     "slug": "latest-apple-tv-plus-tv-shows",
-    "default": false
+    "default": false,
+    "featured": false
   },
   {
     "group": "streaming",
     "name": "globoplay",
     "user": "gustavoddsc",
     "slug": "globoplay-series",
-    "default": false
+    "default": false,
+    "featured": false
   },
   {
     "group": "streaming",
     "name": "hulu",
     "user": "garycrawfordgc",
     "slug": "hulu-shows",
-    "default": false
+    "default": false,
+    "featured": false
   },
   {
     "group": "streaming",
     "name": "paramount+",
     "user": "snoak",
     "slug": "latest-paramount-plus-tv-shows",
-    "default": false
+    "default": false,
+    "featured": false
   }
 ]
