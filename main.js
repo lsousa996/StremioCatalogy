@@ -123,9 +123,9 @@ function getDefaultCatalog(
 ) {
 
   const entries =
-    CONFIG[
-      category.toLowerCase()
-    ];
+  CONFIG[
+    category
+  ];
 
   if (!entries) {
     return null;
@@ -150,9 +150,10 @@ function findCatalogByName(
 ) {
 
   const entries =
-    CONFIG[
-      category
-    ];
+  CONFIG[
+    category
+      .toLowerCase()
+  ];
 
   if (!entries) {
     return null;
