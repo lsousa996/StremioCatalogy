@@ -8,10 +8,10 @@
   },
 
   {
-    "group": "Populares",
-    "name": "Trending",
-    "user": "snoak",
-    "slug": "trending-tv",
-    "default": true
-  }
+  "group": "Populares",
+  "name": "Trending",
+  "user": "hboinay",
+  "slug": "trending-series",
+  "default": true
+}
 ]
