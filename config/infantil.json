@@ -1,15 +1,21 @@
 [
   {
-    "group": "Desenhos Animados",
-    "name": "Lista Completa",
+    "group": "desenhos",
+    "name": "lista-completa",
     "user": "techtitus",
     "slug": "cartoon-network",
     "default": true
   },
-
   {
-    "group": "Studios",
-    "name": "Nickelodeon",
+    "group": "filmes",
+    "name": "lista-completa",
+    "user": "notamongo5",
+    "slug": "family-new",
+    "default": true
+  },
+  {
+    "group": "studios",
+    "name": "nickelodeon",
     "user": "techtitus",
     "slug": "nickelodeon",
     "default": true
