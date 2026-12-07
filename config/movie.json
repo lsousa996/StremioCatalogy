@@ -1,17 +1,37 @@
 [
   {
-    "group": "Todos",
-    "name": "Lista Completa",
+    "group": "todos",
+    "name": "lista-completa",
     "user": "hboinay",
     "slug": "all-movies",
     "default": true
   },
-
   {
-    "group": "Populares",
-    "name": "Trending",
+    "group": "populares",
+    "name": "trending",
     "user": "hboinay",
     "slug": "trending-movies",
+    "default": true
+  },
+  {
+    "group": "populares",
+    "name": "top-imdb",
+    "user": "snoak",
+    "slug": "imdb-top-250-movies",
+    "default": false
+  },
+  {
+    "group": "generos",
+    "name": "acao",
+    "user": "garycrawfordgc",
+    "slug": "action",
+    "default": true
+  },
+  {
+    "group": "streaming",
+    "name": "netflix",
+    "user": "filmaxcortes",
+    "slug": "netflix",
     "default": true
   }
 ]
