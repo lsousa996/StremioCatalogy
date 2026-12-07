@@ -1,15 +1,80 @@
 [
-  { "name": "populares", "user": "zebus", "slug": "anime-airing", "default": true },
-  { "name": "trending", "user": "zebus", "slug": "anime-airing", "default": false },
-  { "name": "destaques", "user": "snoak", "slug": "top-anime-series", "default": false },
-  { "name": "crunchyroll", "user": "snoak", "slug": "crunchyroll-anime", "default": false },
-  { "name": "top-myanimelist", "user": "snoak", "slug": "top-myanimelist-anime", "default": false },
-  { "name": "filmes", "user": "sternbear2", "slug": "anime-movies", "default": false },
-  { "name": "acao", "user": "linvo", "slug": "action-popular-anime", "default": false },
-  { "name": "donghua", "user": "snoak", "slug": "popular-donghua", "default": false },
-  { "name": "ecchi", "user": "snoak", "slug": "popular-ecchi", "default": false },
-  { "name": "isekai", "user": "hdlists", "slug": "isekai-anime", "default": false },
-  { "name": "seinen", "user": "snoak", "slug": "popular-seinen", "default": false },
-  { "name": "shounen", "user": "snoak", "slug": "popular-shounen", "default": false },
-  { "name": "slice-of-life", "user": "snoak", "slug": "popular-slice-of-life", "default": false }
+  {
+    "name": "populares",
+    "user": "zebus",
+    "slug": "anime-airing",
+    "default": true
+  },
+  {
+    "name": "trending",
+    "user": "zebus",
+    "slug": "anime-airing",
+    "default": false
+  },
+  {
+    "name": "destaques",
+    "user": "snoak",
+    "slug": "top-anime-series",
+    "default": false
+  },
+  {
+    "name": "crunchyroll",
+    "user": "snoak",
+    "slug": "crunchyroll-anime",
+    "default": false
+  },
+  {
+    "name": "top-myanimelist",
+    "user": "snoak",
+    "slug": "top-myanimelist-anime",
+    "default": false
+  },
+  {
+    "name": "filmes",
+    "user": "sternbear2",
+    "slug": "anime-movies",
+    "default": false
+  },
+  {
+    "name": "acao",
+    "user": "linvo",
+    "slug": "action-popular-anime",
+    "default": false
+  },
+  {
+    "name": "donghua",
+    "user": "snoak",
+    "slug": "popular-donghua",
+    "default": false
+  },
+  {
+    "name": "ecchi",
+    "user": "snoak",
+    "slug": "popular-ecchi",
+    "default": false
+  },
+  {
+    "name": "isekai",
+    "user": "hdlists",
+    "slug": "isekai-anime",
+    "default": false
+  },
+  {
+    "name": "seinen",
+    "user": "snoak",
+    "slug": "popular-seinen",
+    "default": false
+  },
+  {
+    "name": "shounen",
+    "user": "snoak",
+    "slug": "popular-shounen",
+    "default": false
+  },
+  {
+    "name": "slice-of-life",
+    "user": "snoak",
+    "slug": "popular-slice-of-life",
+    "default": false
+  }
 ]
