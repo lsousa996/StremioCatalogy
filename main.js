@@ -482,7 +482,7 @@ res.json({
   ],
 
 catalogs: GENERATED_CATALOGS
-]
+
 
 });
 
