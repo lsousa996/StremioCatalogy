@@ -146,7 +146,9 @@ function findCatalogByName(
 ) {
 
   const entries =
-    CONFIG[category];
+  CONFIG[
+    category
+  ];
 
   if (!entries) {
     return null;
