@@ -27,11 +27,21 @@ const rows =
     }
   );
 
-console.log("ROWS:", rows.length);
+console.log(
+  "ROWS:",
+  rows.length
+);
 
 if (rows.length > 0) {
-  console.log("FIRST ROW:");
-  console.log(rows[0]);
+
+  console.log(
+    "FIRST ROW:"
+  );
+
+  console.log(
+    rows[0]
+  );
+
 }
 
 /*
@@ -93,34 +103,41 @@ for (const row of rows) {
 
   }
 
-  configs[category]
-    .push({
+  configs[
+    category
+  ].push({
 
-      name:
-        catalogName,
+    name:
+      catalogName,
 
-      user:
-        String(
-          row.User
-        )
-          .trim(),
+    displayName:
+      String(
+        row.DisplayName ||
+        row.Name
+      )
+        .trim(),
 
-      slug:
-        String(
-          row.Slug
-        )
-          .trim(),
+    user:
+      String(
+        row.User
+      )
+        .trim(),
 
-      default:
+    slug:
+      String(
+        row.Slug
+      )
+        .trim(),
 
-        String(
-          row.Default
-        )
-          .trim()
-          .toLowerCase() ===
-        "sim"
+    default:
+      String(
+        row.Default
+      )
+        .trim()
+        .toLowerCase() ===
+      "sim"
 
-    });
+  });
 
 }
 
@@ -180,7 +197,7 @@ Object.entries(
     );
 
     console.log(
-      `✅ ${category}.json gerado`
+      `✅ ${category}.json`
     );
 
   }
