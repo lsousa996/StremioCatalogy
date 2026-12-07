@@ -155,8 +155,8 @@ const GENERATED_LISTS =
   buildListCatalogs();
 
 console.log(
-  GENERATED_LISTS
-    .slice(0,5)
+  "LISTS:",
+  GENERATED_LISTS.length
 );
 
 function getDefaultCatalog(
