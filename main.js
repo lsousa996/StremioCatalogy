@@ -77,38 +77,31 @@ function buildManifestCatalogs() {
 
   const catalogs = [];
 
-  Object.entries(CONFIG)
-    .forEach(
-      ([category, entries]) => {
+  Object.entries(
+    CONFIG
+  ).forEach(
+    ([category, entries]) => {
 
-        const groups =
-          [
-            ...new Set(
-              entries.map(
-                item => item.group
-              )
-            )
-          ];
+      entries.forEach(
+        entry => {
 
-        groups.forEach(
-          group => {
+          catalogs.push({
 
-            catalogs.push({
+            type: category,
 
-              type: category,
+            id:
+              `${category}-${entry.name}`,
 
-              id:
-                `${category.toLowerCase()}-${group.toLowerCase()}`,
+            name:
+              entry.name
 
-              name: group
+          });
 
-            });
+        }
+      );
 
-          }
-        );
-
-      }
-    );
+    }
+  );
 
   return catalogs;
 
