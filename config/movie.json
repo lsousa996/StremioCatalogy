@@ -15,9 +15,65 @@
   },
   {
     "group": "populares",
+    "name": "mais-assistidos",
+    "user": "snoak",
+    "slug": "todays-most-popular-movies-on-television-stats",
+    "default": false
+  },
+  {
+    "group": "populares",
+    "name": "lancamentos",
+    "user": "snoak",
+    "slug": "latest-movies-digital-release",
+    "default": false
+  },
+  {
+    "group": "populares",
+    "name": "indicados-ao-oscar",
+    "user": "jservs7",
+    "slug": "oscar-nominees-for-best-picture",
+    "default": false
+  },
+  {
+    "group": "populares",
     "name": "top-imdb",
     "user": "snoak",
     "slug": "imdb-top-250-movies",
+    "default": false
+  },
+  {
+    "group": "populares",
+    "name": "rotten-tomatoes",
+    "user": "snoak",
+    "slug": "most-popular-movies-on-rotten-tomatoes",
+    "default": false
+  },
+  {
+    "group": "populares",
+    "name": "anos-2020",
+    "user": "hdlists",
+    "slug": "most-popular-movies-of-2020",
+    "default": false
+  },
+  {
+    "group": "populares",
+    "name": "anos-2010",
+    "user": "hdlists",
+    "slug": "best-of-the-2010s",
+    "default": false
+  },
+  {
+    "group": "populares",
+    "name": "anos-2000",
+    "user": "hdlists",
+    "slug": "best-of-the-00s",
+    "default": false
+  },
+  {
+    "group": "populares",
+    "name": "anos-80-e-90",
+    "user": "hdlists",
+    "slug": "nostalgiac-movies-from-the-80s-90s",
     "default": false
   },
   {
@@ -28,10 +84,297 @@
     "default": true
   },
   {
+    "group": "generos",
+    "name": "aventura",
+    "user": "notamongo5",
+    "slug": "adventure-new",
+    "default": false
+  },
+  {
+    "group": "generos",
+    "name": "comedia",
+    "user": "garycrawfordgc",
+    "slug": "comedy",
+    "default": false
+  },
+  {
+    "group": "generos",
+    "name": "crime",
+    "user": "garycrawfordgc",
+    "slug": "crime",
+    "default": false
+  },
+  {
+    "group": "generos",
+    "name": "documentarios",
+    "user": "snoak",
+    "slug": "latest-documentary-movies",
+    "default": false
+  },
+  {
+    "group": "generos",
+    "name": "drama",
+    "user": "garycrawfordgc",
+    "slug": "drama",
+    "default": false
+  },
+  {
+    "group": "generos",
+    "name": "esporte",
+    "user": "hdlists",
+    "slug": "150-best-sports-movies-of-all-time",
+    "default": false
+  },
+  {
+    "group": "generos",
+    "name": "familia",
+    "user": "notamongo5",
+    "slug": "family-new",
+    "default": false
+  },
+  {
+    "group": "generos",
+    "name": "fantasia",
+    "user": "linvo",
+    "slug": "fantasy-popular-movies",
+    "default": false
+  },
+  {
+    "group": "generos",
+    "name": "ficcao-cientifica",
+    "user": "garycrawfordgc",
+    "slug": "sci-fi",
+    "default": false
+  },
+  {
+    "group": "generos",
+    "name": "guerra",
+    "user": "garycrawfordgc",
+    "slug": "war",
+    "default": false
+  },
+  {
+    "group": "generos",
+    "name": "historia",
+    "user": "garycrawfordgc",
+    "slug": "history",
+    "default": false
+  },
+  {
+    "group": "generos",
+    "name": "k-drama",
+    "user": "an-kah",
+    "slug": "popular-korean-movies",
+    "default": false
+  },
+  {
+    "group": "generos",
+    "name": "misterio",
+    "user": "hdlists",
+    "slug": "latest-hd-mystery-movies-top-rated-from-1980-to-today",
+    "default": false
+  },
+  {
+    "group": "generos",
+    "name": "natal",
+    "user": "snoak",
+    "slug": "popular-christmas-movies",
+    "default": false
+  },
+  {
+    "group": "generos",
+    "name": "romance",
+    "user": "snoak",
+    "slug": "latest-romance-movies",
+    "default": false
+  },
+  {
+    "group": "generos",
+    "name": "super-herois",
+    "user": "snoak",
+    "slug": "superhero-movies",
+    "default": false
+  },
+  {
+    "group": "generos",
+    "name": "suspense",
+    "user": "garycrawfordgc",
+    "slug": "thriller",
+    "default": false
+  },
+  {
+    "group": "generos",
+    "name": "terror",
+    "user": "garycrawfordgc",
+    "slug": "horror",
+    "default": false
+  },
+  {
     "group": "streaming",
     "name": "netflix",
-    "user": "filmaxcortes",
-    "slug": "netflix",
+    "user": "garycrawfordgc",
+    "slug": "netflix-movies",
     "default": true
+  },
+  {
+    "group": "streaming",
+    "name": "disney+",
+    "user": "garycrawfordgc",
+    "slug": "disney-movies",
+    "default": false
+  },
+  {
+    "group": "streaming",
+    "name": "hbo-max",
+    "user": "snoak",
+    "slug": "latest-max-movies",
+    "default": false
+  },
+  {
+    "group": "streaming",
+    "name": "prime-video",
+    "user": "garycrawfordgc",
+    "slug": "amazon-prime-movies",
+    "default": false
+  },
+  {
+    "group": "streaming",
+    "name": "apple-tv+",
+    "user": "snoak",
+    "slug": "latest-apple-tv-plus-movies",
+    "default": false
+  },
+  {
+    "group": "streaming",
+    "name": "globoplay",
+    "user": "gustavoddsc",
+    "slug": "globoplay-movies",
+    "default": false
+  },
+  {
+    "group": "streaming",
+    "name": "hulu",
+    "user": "garycrawfordgc",
+    "slug": "hulu-movies",
+    "default": false
+  },
+  {
+    "group": "streaming",
+    "name": "paramount+",
+    "user": "snoak",
+    "slug": "latest-paramount-plus-movies",
+    "default": false
+  },
+  {
+    "group": "franquias",
+    "name": "marvel",
+    "user": "andyhawks",
+    "slug": "universe-marvel-cinematic-universe",
+    "default": true
+  },
+  {
+    "group": "franquias",
+    "name": "dc-universe",
+    "user": "andyhawks",
+    "slug": "universe-dc-extended-universe",
+    "default": false
+  },
+  {
+    "group": "franquias",
+    "name": "batman",
+    "user": "moafew21",
+    "slug": "world-of-batman",
+    "default": false
+  },
+  {
+    "group": "franquias",
+    "name": "superman",
+    "user": "andyhawks",
+    "slug": "universe-superman",
+    "default": false
+  },
+  {
+    "group": "franquias",
+    "name": "x-men-universe",
+    "user": "andyhawks",
+    "slug": "universe-x-men",
+    "default": false
+  },
+  {
+    "group": "franquias",
+    "name": "homem-aranha",
+    "user": "magicnorris",
+    "slug": "spider-man-collection",
+    "default": false
+  },
+  {
+    "group": "franquias",
+    "name": "harry-potter",
+    "user": "thebirdod",
+    "slug": "harry-potter-collection",
+    "default": false
+  },
+  {
+    "group": "franquias",
+    "name": "senhor-dos-aneis",
+    "user": "andyhawks",
+    "slug": "universe-middle-earth",
+    "default": false
+  },
+  {
+    "group": "franquias",
+    "name": "star-wars",
+    "user": "andyhawks",
+    "slug": "universe-star-wars-live-action",
+    "default": false
+  },
+  {
+    "group": "franquias",
+    "name": "piratas-do-caribe",
+    "user": "andyhawks",
+    "slug": "universe-pirates-of-the-caribbean",
+    "default": false
+  },
+  {
+    "group": "franquias",
+    "name": "jack-ryan",
+    "user": "andyhawks",
+    "slug": "universe-jack-ryan",
+    "default": false
+  },
+  {
+    "group": "franquias",
+    "name": "transformers",
+    "user": "andyhawks",
+    "slug": "universe-transformers",
+    "default": false
+  },
+  {
+    "group": "franquias",
+    "name": "planeta-dos-macacos",
+    "user": "andyhawks",
+    "slug": "universe-planet-of-the-apes",
+    "default": false
+  },
+  {
+    "group": "franquias",
+    "name": "jurassic-park",
+    "user": "andyhawks",
+    "slug": "universe-jurassic-park",
+    "default": false
+  },
+  {
+    "group": "franquias",
+    "name": "velozes-e-furiosos",
+    "user": "thebirdod",
+    "slug": "fast-and-furious-collection",
+    "default": false
+  },
+  {
+    "group": "franquias",
+    "name": "exterminador-do-futuro",
+    "user": "andyhawks",
+    "slug": "universe-the-terminator",
+    "default": false
   }
 ]
