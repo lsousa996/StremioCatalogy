@@ -489,11 +489,18 @@ app.get(
 
 app.get("/catalog/:type/:id.json", async (req, res) => {
 
+
+  
   const dynamicCatalog =
     findCatalogById(
       req.params.id
     );
 
+console.log(
+  "DYNAMIC:",
+  dynamicCatalog
+);
+  
   const selectedList =
   req.query.list;
 
