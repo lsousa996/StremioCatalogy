@@ -7,20 +7,20 @@ const workbook =
     "./Planner Addons Stremio.xlsx"
   );
 
-const sheet =
+const worksheet =
   workbook.Sheets[
     workbook.SheetNames[0]
   ];
 
 const rows =
   xlsx.utils.sheet_to_json(
-    sheet,
+    worksheet,
     {
       defval: ""
     }
   );
 
-const grouped = {};
+const configs = {};
 
 for (const row of rows) {
 
@@ -31,11 +31,17 @@ for (const row of rows) {
       .trim()
       .toLowerCase();
 
-  if (!grouped[category]) {
-    grouped[category] = [];
+  if (!category) {
+    continue;
   }
 
-  grouped[category].push({
+  if (!configs[category]) {
+    configs[category] = [];
+  }
+
+  configs[
+    category
+  ].push({
 
     name:
       String(
@@ -85,34 +91,35 @@ if (
 
 }
 
-Object.entries(grouped)
-  .forEach(
-    ([category, data]) => {
+Object.entries(
+  configs
+).forEach(
+  ([category, data]) => {
 
-      const filename =
-        path.join(
-          configDir,
-          `${category}.json`
-        );
-
-      fs.writeFileSync(
-        filename,
-
-        JSON.stringify(
-          data,
-          null,
-          2
-        ),
-
-        "utf8"
+    const outputFile =
+      path.join(
+        configDir,
+        `${category}.json`
       );
 
-      console.log(
-        `✅ ${category}.json`
-      );
+    fs.writeFileSync(
+      outputFile,
 
-    }
-  );
+      JSON.stringify(
+        data,
+        null,
+        2
+      ),
+
+      "utf8"
+    );
+
+    console.log(
+      `✅ ${category}.json`
+    );
+
+  }
+);
 
 console.log(
   "\nConfiguração gerada com sucesso."
