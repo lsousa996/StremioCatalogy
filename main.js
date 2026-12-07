@@ -365,6 +365,24 @@ app.get(
     const catalogName =
       parts.join("-");
 
+    console.log(
+  "CATEGORY:",
+  category
+);
+
+console.log(
+  "CATALOG:",
+  catalogName
+);
+
+console.log(
+  "FOUND:",
+  findCatalog(
+    category,
+    catalogName
+  )
+);
+    
     const catalog =
       findCatalog(
         category,
