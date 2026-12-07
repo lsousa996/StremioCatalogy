@@ -1,5 +1,92 @@
 [
-  { "name": "series", "user": "an-kah", "slug": "popular-korean-shows", "default": true },
-  { "name": "filmes", "user": "an-kah", "slug": "popular-korean-movies", "default": false },
-  { "name": "trending", "user": "snoak", "slug": "kdrama-trending", "default": false }
+  {
+    "name": "series",
+    "user": "an-kah",
+    "slug": "popular-korean-shows",
+    "default": true
+  },
+  {
+    "name": "filmes",
+    "user": "an-kah",
+    "slug": "popular-korean-movies",
+    "default": false
+  },
+  {
+    "name": "trending",
+    "user": "snoak",
+    "slug": "kdrama-trending",
+    "default": false
+  },
+  {
+    "name": "populares",
+    "user": "an-kah",
+    "slug": "popular-korean-shows",
+    "default": false
+  },
+  {
+    "name": "lancamentos",
+    "user": "snoak",
+    "slug": "latest-korean-shows",
+    "default": false
+  },
+  {
+    "name": "acao",
+    "user": "an-kah",
+    "slug": "action-korean-shows",
+    "default": false
+  },
+  {
+    "name": "comedia",
+    "user": "an-kah",
+    "slug": "comedy-korean-shows",
+    "default": false
+  },
+  {
+    "name": "crime",
+    "user": "an-kah",
+    "slug": "crime-korean-shows",
+    "default": false
+  },
+  {
+    "name": "drama",
+    "user": "an-kah",
+    "slug": "drama-korean-shows",
+    "default": false
+  },
+  {
+    "name": "familia",
+    "user": "an-kah",
+    "slug": "family-korean-shows",
+    "default": false
+  },
+  {
+    "name": "fantasia",
+    "user": "an-kah",
+    "slug": "fantasy-korean-shows",
+    "default": false
+  },
+  {
+    "name": "historia",
+    "user": "an-kah",
+    "slug": "history-korean-shows",
+    "default": false
+  },
+  {
+    "name": "misterio",
+    "user": "an-kah",
+    "slug": "mystery-korean-shows",
+    "default": false
+  },
+  {
+    "name": "romance",
+    "user": "an-kah",
+    "slug": "romance-korean-shows",
+    "default": false
+  },
+  {
+    "name": "suspense",
+    "user": "an-kah",
+    "slug": "thriller-korean-shows",
+    "default": false
+  }
 ]
