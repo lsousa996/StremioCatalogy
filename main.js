@@ -402,8 +402,8 @@ console.log(
     
 console.log(
   "USING CONFIG:",
-  dynamicCatalog.user,
-  dynamicCatalog.slug
+  dynamicCatalog?.user,
+  dynamicCatalog?.slug
 );
     
     const response =
