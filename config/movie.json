@@ -1,134 +1,156 @@
 [
   {
+    "name": "trending",
+    "displayName": "Trending",
+    "user": "hboinay",
+    "slug": "trending-movies",
+    "default": true
+  },
+  {
+    "name": "destaques",
+    "displayName": "Destaques",
+    "user": "snoak",
+    "slug": "todays-most-popular-movies-on-television-stats",
+    "default": false
+  },
+  {
+    "name": "lancamentos",
+    "displayName": "Lançamentos",
+    "user": "snoak",
+    "slug": "latest-movies-digital-release",
+    "default": false
+  },
+  {
     "name": "acao",
+    "displayName": "Ação",
     "user": "garycrawfordgc",
     "slug": "action",
     "default": false
   },
   {
     "name": "aventura",
+    "displayName": "Aventura",
     "user": "notamongo5",
     "slug": "adventure-new",
     "default": false
   },
   {
     "name": "comedia",
+    "displayName": "Comédia",
     "user": "garycrawfordgc",
     "slug": "comedy",
     "default": false
   },
   {
     "name": "crime",
+    "displayName": "Crime",
     "user": "garycrawfordgc",
     "slug": "crime",
     "default": false
   },
   {
-    "name": "destaques",
-    "user": "snoak",
-    "slug": "todays-most-popular-movies-on-television-stats",
-    "default": false
-  },
-  {
     "name": "documentarios",
+    "displayName": "Documentários",
     "user": "snoak",
     "slug": "latest-documentary-movies",
     "default": false
   },
   {
     "name": "drama",
+    "displayName": "Drama",
     "user": "garycrawfordgc",
     "slug": "drama",
     "default": false
   },
   {
     "name": "esporte",
+    "displayName": "Esporte",
     "user": "hdlists",
     "slug": "150-best-sports-movies-of-all-time",
     "default": false
   },
   {
     "name": "familia",
+    "displayName": "Família",
     "user": "notamongo5",
     "slug": "family-new",
     "default": false
   },
   {
     "name": "fantasia",
+    "displayName": "Fantasia",
     "user": "linvo",
     "slug": "fantasy-popular-movies",
     "default": false
   },
   {
     "name": "ficcao-cientifica",
+    "displayName": "Ficção Cientifica",
     "user": "garycrawfordgc",
     "slug": "sci-fi",
     "default": false
   },
   {
     "name": "guerra",
+    "displayName": "Guerra",
     "user": "garycrawfordgc",
     "slug": "war",
     "default": false
   },
   {
     "name": "historia",
+    "displayName": "Historia",
     "user": "garycrawfordgc",
     "slug": "history",
     "default": false
   },
   {
-    "name": "lancamentos",
-    "user": "snoak",
-    "slug": "latest-movies-digital-release",
-    "default": false
-  },
-  {
     "name": "misterio",
+    "displayName": "Mistério",
     "user": "hdlists",
     "slug": "latest-hd-mystery-movies-top-rated-from-1980-to-today",
     "default": false
   },
   {
     "name": "natal",
+    "displayName": "Natal",
     "user": "snoak",
     "slug": "popular-christmas-movies",
     "default": false
   },
   {
-    "name": "populares",
-    "user": "hboinay",
-    "slug": "all-movies",
-    "default": true
-  },
-  {
     "name": "romance",
+    "displayName": "Romance",
     "user": "snoak",
     "slug": "latest-romance-movies",
     "default": false
   },
   {
     "name": "super-herois",
+    "displayName": "Super-Heróis",
     "user": "snoak",
     "slug": "superhero-movies",
     "default": false
   },
   {
     "name": "suspense",
+    "displayName": "Suspense",
     "user": "garycrawfordgc",
     "slug": "thriller",
     "default": false
   },
   {
     "name": "terror",
+    "displayName": "Terror",
     "user": "garycrawfordgc",
     "slug": "horror",
     "default": false
   },
   {
-    "name": "trending",
+    "name": "populares",
+    "displayName": "Todos os Filmes",
     "user": "hboinay",
-    "slug": "trending-movies",
+    "slug": "all-movies",
     "default": false
   }
 ]
