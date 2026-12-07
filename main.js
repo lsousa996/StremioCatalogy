@@ -96,7 +96,7 @@ function buildManifestCatalogs() {
               `${category}-${entry.name}`,
 
             name:
-              entry.name
+              entry.displayName || entry.name
 
           });
 
