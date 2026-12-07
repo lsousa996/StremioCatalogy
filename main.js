@@ -107,6 +107,33 @@ function buildManifestCatalogs() {
 
 }
 
+function findCatalog(
+  category,
+  catalogName
+) {
+
+  const entries =
+    CONFIG[category];
+
+  if (!entries) {
+    return null;
+  }
+
+  return entries.find(
+    item =>
+      item.name ===
+      catalogName
+  );
+
+}
+
+console.log(
+  findCatalog(
+    "movie",
+    "top-imdb"
+  )
+);
+
 function buildListCatalogs() {
 
   const catalogs = [];
