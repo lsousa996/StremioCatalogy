@@ -151,15 +151,6 @@ function buildListCatalogs() {
 const GENERATED_CATALOGS =
   buildManifestCatalogs();
 
-const GENERATED_LISTS =
-  buildListCatalogs()
-    .slice(0,10);
-
-console.log(
-  "LISTS:",
-  GENERATED_LISTS.length
-);
-
 function getDefaultCatalog(
   category,
   group
