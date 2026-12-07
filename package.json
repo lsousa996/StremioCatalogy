@@ -2,14 +2,16 @@
   "name": "anime-hub-stremio",
   "version": "1.0.0",
   "type": "module",
-  "description": "Anime catalogs powered by MDBList",
+  "description": "Catálogos MDBList para Stremio",
   "main": "main.js",
   "scripts": {
-    "start": "node main.js"
+    "start": "node main.js",
+    "build-config": "node scripts/build-config.js"
   },
   "dependencies": {
     "cors": "^2.8.5",
     "dotenv": "^16.4.5",
-    "express": "^4.21.2"
+    "express": "^4.21.2",
+    "xlsx": "^0.18.5"
   }
 }
