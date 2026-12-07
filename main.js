@@ -182,9 +182,7 @@ console.log(
     parts.join("-");
 
   const entries =
-  CONFIG[
-    category
-      .toLowerCase()
+    CONFIG[category];
   ];
 
   if (!entries) {
