@@ -27,11 +27,14 @@ function loadConfig() {
     );
 
   const files = [
-    "anime.json",
-    "movie.json",
-    "series.json",
-    "infantil.json"
-  ];
+  "movie.json",
+  "series.json",
+  "animes.json",
+  "streaming.json",
+  "franquias.json",
+  "k-drama.json",
+  "infantil.json"
+];
 
   const config = {};
 
@@ -107,84 +110,8 @@ function buildManifestCatalogs() {
 
 }
 
-function buildListCatalogs() {
-
-  const catalogs = [];
-
-  Object.entries(
-    CONFIG
-  ).forEach(
-    ([category, entries]) => {
-
-      entries.forEach(
-        entry => {
-
-          catalogs.push({
-
-            type: category,
-
-            id:
-              `${category}-${entry.name}`,
-
-            name:
-              entry.name
-
-          });
-
-        }
-      );
-
-    }
-  );
-
-  return catalogs;
-
-}
-
-function buildFeaturedCatalogs() {
-
-  const catalogs = [];
-
-  Object.entries(
-    CONFIG
-  ).forEach(
-    ([category, entries]) => {
-
-      entries
-        .filter(
-          item =>
-            item.featured === true
-        )
-        .forEach(
-          item => {
-
-            catalogs.push({
-
-              type: category,
-
-              id:
-                `${category}-${item.name}`,
-
-              name:
-                item.name
-
-            });
-
-          }
-        );
-
-    }
-  );
-
-  return catalogs;
-
-}
-
 const GENERATED_CATALOGS =
   buildManifestCatalogs();
-
-const GENERATED_FEATURED =
-  buildFeaturedCatalogs();
 
 function findCatalog(
   category,
@@ -195,25 +122,10 @@ function findCatalog(
     CONFIG[category];
 
   if (!entries) {
-    console.log(
-      "CATEGORY NOT FOUND:",
-      category
-    );
     return null;
   }
 
-  console.log(
-    "SEARCH:",
-    category,
-    catalogName
-  );
-
-  console.log(
-    "AVAILABLE:",
-    entries.map(
-      item => item.name
-    )
-  );
+  
 
   return entries.find(
     item =>
@@ -386,50 +298,12 @@ app.get(
     const catalogName =
       parts.join("-");
 
-    console.log(
-  "CATEGORY:",
-  category
-);
-
-console.log(
-  "CATALOG:",
-  catalogName
-);
-
-console.log(
-  "FOUND:",
-  findCatalog(
-    category,
-    catalogName
-  )
-);
-    
+      
     const catalog =
       findCatalog(
         category,
         catalogName
       );
-
-console.log(
-  "ID:",
-  req.params.id
-);
-
-console.log(
-  "CATEGORY:",
-  category
-);
-
-console.log(
-  "CATALOG:",
-  catalogName
-);
-
-console.log(
-  "FOUND:",
-  catalog
-);
-
     
     if (!catalog) {
 
