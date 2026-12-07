@@ -1,92 +1,107 @@
 [
   {
+    "name": "trending",
+    "displayName": "Trending",
+    "user": "an-kah",
+    "slug": "popular-korean-shows-this-month",
+    "default": true
+  },
+  {
+    "name": "populares",
+    "displayName": "Populares",
+    "user": "an-kah",
+    "slug": "popular-korean-shows",
+    "default": false
+  },
+  {
+    "name": "lancamentos",
+    "displayName": "Lançamentos",
+    "user": "an-kah",
+    "slug": "latest-korean-shows",
+    "default": false
+  },
+  {
     "name": "acao",
+    "displayName": "Ação",
     "user": "an-kah",
     "slug": "korean-action-shows",
     "default": false
   },
   {
     "name": "comedia",
+    "displayName": "Comédia",
     "user": "an-kah",
     "slug": "korean-comedy-shows",
     "default": false
   },
   {
     "name": "crime",
+    "displayName": "Crime",
     "user": "an-kah",
     "slug": "korean-crime-shows",
     "default": false
   },
   {
     "name": "drama",
+    "displayName": "Drama",
     "user": "an-kah",
     "slug": "korean-drama-shows",
     "default": false
   },
   {
     "name": "familia",
+    "displayName": "Família",
     "user": "an-kah",
     "slug": "korean-family-shows",
     "default": false
   },
   {
     "name": "fantasia",
+    "displayName": "Fantasia",
     "user": "an-kah",
     "slug": "korean-fantasy-shows",
     "default": false
   },
   {
-    "name": "filmes",
-    "user": "linvo",
-    "slug": "korean-dramas-popular-movies",
-    "default": false
-  },
-  {
     "name": "historia",
+    "displayName": "Historia",
     "user": "an-kah",
     "slug": "korean-sageuk-shows",
     "default": false
   },
   {
-    "name": "lancamentos",
-    "user": "an-kah",
-    "slug": "latest-korean-shows",
-    "default": false
-  },
-  {
     "name": "misterio",
+    "displayName": "Mistério",
     "user": "an-kah",
     "slug": "korean-mystery-shows",
     "default": false
   },
   {
-    "name": "populares",
-    "user": "an-kah",
-    "slug": "popular-korean-shows",
-    "default": false
-  },
-  {
     "name": "romance",
+    "displayName": "Romance",
     "user": "an-kah",
     "slug": "korean-romance-shows",
     "default": false
   },
   {
-    "name": "series",
-    "user": "linvo",
-    "slug": "korean-dramas-popular-series",
-    "default": true
-  },
-  {
     "name": "suspense",
+    "displayName": "Suspense",
     "user": "an-kah",
     "slug": "korean-thriller-shows",
     "default": false
   },
   {
-    "name": "trending",
-    "user": "an-kah",
-    "slug": "popular-korean-shows-this-month",
+    "name": "series",
+    "displayName": "Todas as Séries",
+    "user": "linvo",
+    "slug": "korean-dramas-popular-series",
+    "default": false
+  },
+  {
+    "name": "filmes",
+    "displayName": "Todos os Filmes",
+    "user": "linvo",
+    "slug": "korean-dramas-popular-movies",
     "default": false
   }
 ]
