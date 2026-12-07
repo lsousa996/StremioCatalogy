@@ -27,6 +27,13 @@ const rows =
     }
   );
 
+console.log("ROWS:", rows.length);
+
+if (rows.length > 0) {
+  console.log("FIRST ROW:");
+  console.log(rows[0]);
+}
+
 /*
 |--------------------------------------------------------------------------
 | CONFIGS
