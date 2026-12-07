@@ -2,6 +2,12 @@ import fs from "fs";
 import path from "path";
 import xlsx from "xlsx";
 
+/*
+|--------------------------------------------------------------------------
+| PLANILHA
+|--------------------------------------------------------------------------
+*/
+
 const workbook =
   xlsx.readFile(
     "./Planner Addons Stremio.xlsx"
@@ -20,9 +26,25 @@ const rows =
     }
   );
 
+/*
+|--------------------------------------------------------------------------
+| CONFIGS
+|--------------------------------------------------------------------------
+*/
+
 const configs = {};
 
+/*
+|--------------------------------------------------------------------------
+| LEITURA DAS LINHAS
+|--------------------------------------------------------------------------
+*/
+
 for (const row of rows) {
+
+  if (!row.Category) {
+    continue;
+  }
 
   const category =
     String(
@@ -31,47 +53,95 @@ for (const row of rows) {
       .trim()
       .toLowerCase();
 
-  if (!category) {
-    continue;
-  }
-
   if (!configs[category]) {
-    configs[category] = [];
+
+    configs[category] =
+      [];
+
   }
 
-  configs[
-    category
-  ].push({
+  const catalogName =
+    String(
+      row.Name
+    )
+      .trim()
+      .toLowerCase();
 
-    name:
-      String(
-        row.Name
-      )
-        .trim()
-        .toLowerCase(),
+  const exists =
+    configs[category]
+      .some(
+        item =>
+          item.name ===
+          catalogName
+      );
 
-    user:
-      String(
-        row.User
-      )
-        .trim(),
+  if (exists) {
 
-    slug:
-      String(
-        row.Slug
-      )
-        .trim(),
+    console.warn(
+      `⚠️ Duplicado ignorado: ${category} / ${catalogName}`
+    );
 
-    default:
-      String(
-        row.Default
-      )
-        .trim()
-        .toLowerCase() === "sim"
+    continue;
 
-  });
+  }
+
+  configs[category]
+    .push({
+
+      name:
+        catalogName,
+
+      user:
+        String(
+          row.User
+        )
+          .trim(),
+
+      slug:
+        String(
+          row.Slug
+        )
+          .trim(),
+
+      default:
+
+        String(
+          row.Default
+        )
+          .trim()
+          .toLowerCase() ===
+        "sim"
+
+    });
 
 }
+
+/*
+|--------------------------------------------------------------------------
+| ORDENAÇÃO
+|--------------------------------------------------------------------------
+*/
+
+Object.values(
+  configs
+).forEach(
+  items => {
+
+    items.sort(
+      (a, b) =>
+        a.name.localeCompare(
+          b.name
+        )
+    );
+
+  }
+);
+
+/*
+|--------------------------------------------------------------------------
+| PASTA CONFIG
+|--------------------------------------------------------------------------
+*/
 
 const configDir =
   path.join(
@@ -91,6 +161,12 @@ if (
 
 }
 
+/*
+|--------------------------------------------------------------------------
+| GERAÇÃO DOS JSONS
+|--------------------------------------------------------------------------
+*/
+
 Object.entries(
   configs
 ).forEach(
@@ -103,6 +179,7 @@ Object.entries(
       );
 
     fs.writeFileSync(
+
       outputFile,
 
       JSON.stringify(
@@ -112,15 +189,30 @@ Object.entries(
       ),
 
       "utf8"
+
     );
 
     console.log(
-      `✅ ${category}.json`
+      `✅ ${category}.json gerado`
     );
 
   }
 );
 
+/*
+|--------------------------------------------------------------------------
+| FINAL
+|--------------------------------------------------------------------------
+*/
+
 console.log(
-  "\nConfiguração gerada com sucesso."
+  "\n✅ Configuração gerada com sucesso."
+);
+
+console.log(
+  `📁 Total de categorias: ${
+    Object.keys(
+      configs
+    ).length
+  }`
 );
