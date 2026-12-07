@@ -4,146 +4,167 @@
     "name": "lista-completa",
     "user": "skapytek",
     "slug": "all-animes-shows",
-    "default": true
+    "default": true,
+    "featured": false
   },
   {
     "group": "populares",
     "name": "trending",
     "user": "moafew21",
     "slug": "trending-anime",
-    "default": true
+    "default": true,
+    "featured": false
   },
   {
     "group": "populares",
     "name": "mais-assistidos",
     "user": "solo_streaming",
     "slug": "best-anime-shows-mal-710-ja65sonhz1",
-    "default": false
+    "default": false,
+    "featured": false
   },
   {
     "group": "populares",
     "name": "crunchyroll",
     "user": "solo_streaming",
     "slug": "crunchyroll-shows",
-    "default": false
+    "default": false,
+    "featured": false
   },
   {
     "group": "populares",
     "name": "top-myanimelist",
     "user": "solo_streaming",
     "slug": "myanimelist-top-rated",
-    "default": false
+    "default": false,
+    "featured": false
   },
   {
     "group": "populares",
     "name": "anos-2020",
     "user": "rasenringu",
     "slug": "last-4-years-animes",
-    "default": false
+    "default": false,
+    "featured": false
   },
   {
     "group": "populares",
     "name": "anos-2010",
     "user": "rasenringu",
     "slug": "2010s-animes-6-mal-180-to-2k-mins",
-    "default": false
+    "default": false,
+    "featured": false
   },
   {
     "group": "populares",
     "name": "anos-2000",
     "user": "rasenringu",
     "slug": "2000s-animes-180-to-2k-mins",
-    "default": false
+    "default": false,
+    "featured": false
   },
   {
     "group": "generos",
     "name": "action",
     "user": "cont90",
     "slug": "top-action-anime",
-    "default": true
+    "default": true,
+    "featured": true
   },
   {
     "group": "generos",
     "name": "donghua",
     "user": "axee4",
     "slug": "donghua",
-    "default": false
+    "default": false,
+    "featured": false
   },
   {
     "group": "generos",
     "name": "ecchi",
     "user": "plsharevme",
     "slug": "anime-ecchi",
-    "default": false
+    "default": false,
+    "featured": false
   },
   {
     "group": "generos",
     "name": "isekai",
     "user": "axee4",
     "slug": "anime-isekai",
-    "default": false
+    "default": false,
+    "featured": false
   },
   {
     "group": "generos",
     "name": "seinen",
     "user": "axee4",
     "slug": "anime-seinen",
-    "default": false
+    "default": false,
+    "featured": false
   },
   {
     "group": "generos",
     "name": "shounen",
     "user": "axee4",
     "slug": "anime-hounen",
-    "default": false
+    "default": false,
+    "featured": false
   },
   {
     "group": "generos",
     "name": "slice-of-life",
     "user": "axee4",
     "slug": "anime-slice-of-life",
-    "default": false
+    "default": false,
+    "featured": false
   },
   {
     "group": "filmes-de-anime",
     "name": "trending",
     "user": "snoak",
     "slug": "trending-anime-movies",
-    "default": true
+    "default": true,
+    "featured": false
   },
   {
     "group": "filmes-de-anime",
     "name": "lancamentos",
     "user": "iamscallywag",
     "slug": "latest-anime-movies",
-    "default": false
+    "default": false,
+    "featured": false
   },
   {
     "group": "filmes-de-anime",
     "name": "populares",
     "user": "galacticboy",
     "slug": "best-anime",
-    "default": false
+    "default": false,
+    "featured": false
   },
   {
     "group": "filmes-de-anime",
     "name": "crunchyroll",
     "user": "frostypolicia",
     "slug": "crunchyroll-movies",
-    "default": false
+    "default": false,
+    "featured": false
   },
   {
     "group": "filmes-de-anime",
     "name": "streaming",
     "user": "frostypolicia",
     "slug": "netflix-anime-movies",
-    "default": false
+    "default": false,
+    "featured": false
   },
   {
     "group": "filmes-de-anime",
     "name": "lista-completa",
     "user": "iamscallywag",
     "slug": "anime-movies-of-all-time",
-    "default": false
+    "default": false,
+    "featured": false
   }
 ]
