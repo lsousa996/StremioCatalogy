@@ -181,16 +181,18 @@ function findCatalogById(
   }
 
   const normalizedGroup =
-    group.replace(
-      /-/g,
-      " "
-    );
+  group
+    .replace(/-/g, " ")
+    .normalize("NFD")
+    .replace(/[\u0300-\u036f]/g, "");
 
   return entries.find(
     item =>
       item.group
-        .toLowerCase()
-        .replace(/\s+/g, " ")
+      .toLowerCase()
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .replace(/\s+/g, " ")
         === normalizedGroup.toLowerCase() &&
       item.default === true
   );
