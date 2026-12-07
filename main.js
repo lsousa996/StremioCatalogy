@@ -188,13 +188,6 @@ function getCatalogOptions(
 
 }
 
-console.log(
-  getCatalogOptions(
-    "movie",
-    "populares"
-  )
-);
-
 function getGroups(
   category
 ) {
@@ -215,12 +208,6 @@ function getGroups(
   ];
 
 }
-
-console.log(
-  getGroups(
-    "movie"
-  )
-);
 
 function findCatalogById(
   catalogId
