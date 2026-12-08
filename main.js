@@ -352,33 +352,10 @@ async function getTMDBMeta(
     await response.json();
 
   const result =
-  type === "movie"
-    ? data.movie_results?.[0]
-    : data.tv_results?.[0];
+    type === "movie"
+      ? data.movie_results?.[0]
+      : data.tv_results?.[0];
 
-  console.log(
-  "TMDB ID:",
-  result.id
-);
-
-const tvDetails =
-  await fetch(
-    `https://api.themoviedb.org/3/tv/${result.id}?api_key=${process.env.TMDB_API_KEY}&language=pt-BR`
-  );
-
-const tvData =
-  await tvDetails.json();
-
-console.log(
-  "SEASONS:",
-  tvData.number_of_seasons
-);
-
-console.log(
-  "EPISODES:",
-  tvData.number_of_episodes
-);
-  
   if (!result) {
     return null;
   }
@@ -389,6 +366,7 @@ console.log(
   );
 
   return result;
+
 }
 
 /*
