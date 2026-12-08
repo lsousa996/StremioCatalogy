@@ -375,6 +375,10 @@ if (
       `https://api.themoviedb.org/3/tv/${result.id}?api_key=${process.env.TMDB_API_KEY}&language=pt-BR`
     );
 
+  console.log(
+  tvData.seasons
+);
+  
   const tvData =
     await tvResponse.json();
 
