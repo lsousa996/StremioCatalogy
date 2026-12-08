@@ -425,7 +425,19 @@ app.get(
         );
 
       }
-
+            if (cached) {
+        
+          console.log(
+            "CACHE HIT:",
+            cacheKey
+          );
+        
+          return res.json(
+            cached
+          );
+        
+        }
+      
       const endpoint =
         `https://api.mdblist.com/lists/${catalog.user}/${catalog.slug}/items?apikey=${MDBLIST_API_KEY}&limit=100`;
 
@@ -511,19 +523,6 @@ app.get(
 
   }
 );
-
-if (cached) {
-
-  console.log(
-    "CACHE HIT:",
-    cacheKey
-  );
-
-  return res.json(
-    cached
-  );
-
-}
 
 /*
 |--------------------------------------------------------------------------
