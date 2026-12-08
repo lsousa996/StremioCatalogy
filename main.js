@@ -378,6 +378,14 @@ if (
   const tvData =
     await tvResponse.json();
 
+  console.log(
+  JSON.stringify(
+    tvData.seasons[1],
+    null,
+    2
+  )
+);
+  
    console.log(
     tvData.seasons
   );
