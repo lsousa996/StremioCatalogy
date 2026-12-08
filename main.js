@@ -309,6 +309,11 @@ app.get(
         catalogName
       );
     
+console.log("CATEGORY:", category);
+console.log("CATALOG:", catalogName);
+console.log("FOUND:", catalog);
+
+    
     if (!catalog) {
 
       return res.json({
@@ -330,6 +335,9 @@ app.get(
       const data =
         await response.json();
 
+console.log("MDBLIST RESPONSE:");
+console.log(JSON.stringify(data, null, 2));
+      
       const items = [
         ...(data.movies || []),
         ...(data.shows || [])
