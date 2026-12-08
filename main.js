@@ -4,6 +4,24 @@ import dotenv from "dotenv";
 import fs from "fs";
 import path from "path";
 
+const CACHE_DIR =
+  path.join(
+    process.cwd(),
+    "cache"
+  );
+
+if (
+  !fs.existsSync(
+    CACHE_DIR
+  )
+) {
+
+  fs.mkdirSync(
+    CACHE_DIR
+  );
+
+}
+
 const tmdbCache = new Map();
 
 const CACHE_DURATION =
@@ -185,6 +203,80 @@ function saveToCache(
 
 }
 
+function readCatalogCache(
+  cacheKey
+) {
+
+  const filePath =
+    path.join(
+      CACHE_DIR,
+      `${cacheKey}.json`
+    );
+
+  if (
+    !fs.existsSync(
+      filePath
+    )
+  ) {
+
+    return null;
+
+  }
+
+  const stats =
+    fs.statSync(
+      filePath
+    );
+
+  const age =
+    Date.now() -
+    stats.mtimeMs;
+
+  const ONE_DAY =
+    1000 * 60 * 60 * 24;
+
+  if (
+    age > ONE_DAY
+  ) {
+
+    return null;
+
+  }
+
+  return JSON.parse(
+    fs.readFileSync(
+      filePath,
+      "utf8"
+    )
+  );
+
+}
+
+function writeCatalogCache(
+  cacheKey,
+  data
+) {
+
+  const filePath =
+    path.join(
+      CACHE_DIR,
+      `${cacheKey}.json`
+    );
+
+  fs.writeFileSync(
+    filePath,
+
+    JSON.stringify(
+      data,
+      null,
+      2
+    ),
+
+    "utf8"
+  );
+
+}
+
 /*
 |--------------------------------------------------------------------------
 | RPDB
@@ -324,6 +416,22 @@ console.log("FOUND:", catalog);
 
     try {
 
+      const cacheKey =
+  req.params.id;
+
+const cached =
+  readCatalogCache(
+    cacheKey
+  );
+
+if (cached) {
+
+  return res.json(
+    cached
+  );
+
+}
+      
       const endpoint =
         `https://api.mdblist.com/lists/${catalog.user}/${catalog.slug}/items?apikey=${MDBLIST_API_KEY}&limit=100`;
 
@@ -373,9 +481,19 @@ console.log(JSON.stringify(data, null, 2));
           })
         );
 
-      return res.json({
-        metas
-      });
+      const responseData = {
+  metas
+    };
+    
+    writeCatalogCache(
+      cacheKey,
+      responseData
+    );
+    
+          
+          return res.json(
+      responseData
+    );
 
     }
     catch (error) {
