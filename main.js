@@ -394,18 +394,12 @@ app.get(
     const catalogName =
       parts.join("-");
 
-      
     const catalog =
       findCatalog(
         category,
         catalogName
       );
-    
-console.log("CATEGORY:", category);
-console.log("CATALOG:", catalogName);
-console.log("FOUND:", catalog);
 
-    
     if (!catalog) {
 
       return res.json({
@@ -417,21 +411,21 @@ console.log("FOUND:", catalog);
     try {
 
       const cacheKey =
-  req.params.id;
+        req.params.id;
 
-const cached =
-  readCatalogCache(
-    cacheKey
-  );
+      const cached =
+        readCatalogCache(
+          cacheKey
+        );
 
-if (cached) {
+      if (cached) {
 
-  return res.json(
-    cached
-  );
+        return res.json(
+          cached
+        );
 
-}
-      
+      }
+
       const endpoint =
         `https://api.mdblist.com/lists/${catalog.user}/${catalog.slug}/items?apikey=${MDBLIST_API_KEY}&limit=100`;
 
@@ -443,9 +437,19 @@ if (cached) {
       const data =
         await response.json();
 
-console.log("MDBLIST RESPONSE:");
-console.log(JSON.stringify(data, null, 2));
-      
+      if (data.error) {
+
+        console.error(
+          "MDBLIST ERROR:",
+          data.error
+        );
+
+        return res.json({
+          metas: []
+        });
+
+      }
+
       const items = [
         ...(data.movies || []),
         ...(data.shows || [])
@@ -482,18 +486,17 @@ console.log(JSON.stringify(data, null, 2));
         );
 
       const responseData = {
-  metas
-    };
-    
-    writeCatalogCache(
-      cacheKey,
-      responseData
-    );
-    
-          
-          return res.json(
-      responseData
-    );
+        metas
+      };
+
+      writeCatalogCache(
+        cacheKey,
+        responseData
+      );
+
+      return res.json(
+        responseData
+      );
 
     }
     catch (error) {
@@ -508,6 +511,19 @@ console.log(JSON.stringify(data, null, 2));
 
   }
 );
+
+if (cached) {
+
+  console.log(
+    "CACHE HIT:",
+    cacheKey
+  );
+
+  return res.json(
+    cached
+  );
+
+}
 
 /*
 |--------------------------------------------------------------------------
