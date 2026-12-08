@@ -514,11 +514,6 @@ const skip =
 
       }
 
-      const items = [
-        ...(data.movies || []),
-        ...(data.shows || [])
-      ];
-
       let items = [
   ...(data.movies || []),
   ...(data.shows || [])
