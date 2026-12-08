@@ -110,16 +110,19 @@ function buildManifestCatalogs() {
         entry => {
 
           catalogs.push({
-    
-      type: category,
-    
-      id:
-        `${category}-${entry.name}`,
-    
-      name:
-        entry.displayName ||
-        entry.name
+  type: category,
 
+  id:
+    `${category}-${entry.name}`,
+
+  name:
+    entry.displayName ||
+    entry.name,
+
+  extraSupported: [
+    "search",
+    "skip"
+  ]
 });
 
         }
@@ -435,6 +438,14 @@ app.get(
         catalogName
       );
 
+    const search =
+  req.query.search || "";
+
+const skip =
+  Number(
+    req.query.skip || 0
+  );
+    
     if (!catalog) {
 
       return res.json({
@@ -467,8 +478,8 @@ app.get(
       }
 
       const endpoint =
-        `https://api.mdblist.com/lists/${catalog.user}/${catalog.slug}/items?apikey=${MDBLIST_API_KEY}&limit=100`;
-
+  `https://api.mdblist.com/lists/${catalog.user}/${catalog.slug}/items?apikey=${MDBLIST_API_KEY}&limit=100&offset=${skip}`;
+      
       const response =
         await fetch(
           endpoint
@@ -508,6 +519,25 @@ app.get(
         ...(data.shows || [])
       ];
 
+      let items = [
+  ...(data.movies || []),
+  ...(data.shows || [])
+];
+
+if (search) {
+
+  items =
+    items.filter(
+      item =>
+        item.title
+          ?.toLowerCase()
+          .includes(
+            search.toLowerCase()
+          )
+    );
+
+}
+      
       const metas =
         items.map(
           item => ({
