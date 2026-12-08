@@ -360,60 +360,56 @@ async function getTMDBMeta(
     return null;
   }
 
-if (
-  type === "series" &&
-  result.id
-) {
-
-  console.log(
-    "TMDB ID:",
+  if (
+    type === "series" &&
     result.id
-  );
+  ) {
 
-  const tvResponse =
-    await fetch(
-      `https://api.themoviedb.org/3/tv/${result.id}?api_key=${process.env.TMDB_API_KEY}&language=pt-BR`
+    console.log(
+      "TMDB ID:",
+      result.id
     );
-  
-  const tvData =
-    await tvResponse.json();
 
-  const seasonResponse =
-  await fetch(
-    `https://api.themoviedb.org/3/tv/${result.id}/season/1?api_key=${process.env.TMDB_API_KEY}&language=pt-BR`
-  );
+    const tvResponse =
+      await fetch(
+        `https://api.themoviedb.org/3/tv/${result.id}?api_key=${process.env.TMDB_API_KEY}&language=pt-BR`
+      );
 
-const seasonData =
-  await seasonResponse.json();
+    const tvData =
+      await tvResponse.json();
 
-console.log(
-  "EPISODE SAMPLE:"
-);
+    console.log(
+      "SEASONS:",
+      tvData.number_of_seasons
+    );
 
-console.log(
-  JSON.stringify(
-    seasonData.episodes?.[0],
-    null,
-    2
-  )
-);
-    
-   console.log(
-    tvData.seasons
-  );
-  
-  console.log(
-    "SEASONS:",
-    tvData.number_of_seasons
-  );
+    console.log(
+      "EPISODES:",
+      tvData.number_of_episodes
+    );
 
-  console.log(
-    "EPISODES:",
-    tvData.number_of_episodes
-  );
+    const seasonResponse =
+      await fetch(
+        `https://api.themoviedb.org/3/tv/${result.id}/season/1?api_key=${process.env.TMDB_API_KEY}&language=pt-BR`
+      );
 
-}
-  
+    const seasonData =
+      await seasonResponse.json();
+
+    console.log(
+      "EPISODE SAMPLE:"
+    );
+
+    console.log(
+      JSON.stringify(
+        seasonData.episodes?.[0],
+        null,
+        2
+      )
+    );
+
+  }
+
   saveToCache(
     cacheKey,
     result
