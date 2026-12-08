@@ -360,6 +360,36 @@ async function getTMDBMeta(
     return null;
   }
 
+if (
+  type === "series" &&
+  result.id
+) {
+
+  console.log(
+    "TMDB ID:",
+    result.id
+  );
+
+  const tvResponse =
+    await fetch(
+      `https://api.themoviedb.org/3/tv/${result.id}?api_key=${process.env.TMDB_API_KEY}&language=pt-BR`
+    );
+
+  const tvData =
+    await tvResponse.json();
+
+  console.log(
+    "SEASONS:",
+    tvData.number_of_seasons
+  );
+
+  console.log(
+    "EPISODES:",
+    tvData.number_of_episodes
+  );
+
+}
+  
   saveToCache(
     cacheKey,
     result
