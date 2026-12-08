@@ -402,7 +402,7 @@ res.json({
 
  behaviorHints: {
   configurable: true
-}
+},
 
 catalogs: GENERATED_CATALOGS
 
