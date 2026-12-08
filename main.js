@@ -110,17 +110,17 @@ function buildManifestCatalogs() {
         entry => {
 
           catalogs.push({
+    
+      type: category,
+    
+      id:
+        `${category}-${entry.name}`,
+    
+      name:
+        entry.displayName ||
+        entry.name
 
-            type: category,
-
-            id:
-              `${category}-${entry.name}`,
-
-            name:
-              entry.displayName ||
-              entry.name
-            
-          });
+});
 
         }
       );
@@ -405,7 +405,6 @@ res.json({
 }
 
 catalogs: GENERATED_CATALOGS
-
 
 });
 
