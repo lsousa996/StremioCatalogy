@@ -397,31 +397,7 @@ console.log(
     2
   )
 );
-  
-  const seasonResponse =
-  await fetch(
-    `https://api.themoviedb.org/3/tv/${result.id}/season/1?api_key=${process.env.TMDB_API_KEY}&language=pt-BR`
-  );
-
-const seasonData =
-  await seasonResponse.json();
-
-console.log(
-  "EPISODE SAMPLE:"
-);
-
-console.log(
-  seasonData.episodes?.[0]
-);
-  
-  console.log(
-  JSON.stringify(
-    tvData.seasons[1],
-    null,
-    2
-  )
-);
-  
+    
    console.log(
     tvData.seasons
   );
