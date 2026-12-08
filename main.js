@@ -408,10 +408,10 @@ app.get(
 
     }
 
-    try {
+    const cacheKey =
+      `${category}-${catalogName}`;
 
-      const cacheKey =
-        req.params.id;
+    try {
 
       const cached =
         readCatalogCache(
@@ -420,24 +420,17 @@ app.get(
 
       if (cached) {
 
+        console.log(
+          "CACHE HIT:",
+          cacheKey
+        );
+
         return res.json(
           cached
         );
 
       }
-            if (cached) {
-        
-          console.log(
-            "CACHE HIT:",
-            cacheKey
-          );
-        
-          return res.json(
-            cached
-          );
-        
-        }
-      
+
       const endpoint =
         `https://api.mdblist.com/lists/${catalog.user}/${catalog.slug}/items?apikey=${MDBLIST_API_KEY}&limit=100`;
 
@@ -455,6 +448,19 @@ app.get(
           "MDBLIST ERROR:",
           data.error
         );
+
+        const cachedFallback =
+          readCatalogCache(
+            cacheKey
+          );
+
+        if (cachedFallback) {
+
+          return res.json(
+            cachedFallback
+          );
+
+        }
 
         return res.json({
           metas: []
@@ -490,7 +496,6 @@ app.get(
             releaseInfo:
               String(
                 item.release_year ||
-                item.ano_de_lançamento ||
                 ""
               )
 
@@ -513,7 +518,23 @@ app.get(
     }
     catch (error) {
 
-      console.error(error);
+      console.error(
+        "CATALOG ERROR:",
+        error
+      );
+
+      const cachedFallback =
+        readCatalogCache(
+          cacheKey
+        );
+
+      if (cachedFallback) {
+
+        return res.json(
+          cachedFallback
+        );
+
+      }
 
       return res.json({
         metas: []
