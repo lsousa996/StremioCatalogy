@@ -374,14 +374,14 @@ if (
     await fetch(
       `https://api.themoviedb.org/3/tv/${result.id}?api_key=${process.env.TMDB_API_KEY}&language=pt-BR`
     );
-
-  console.log(
-  tvData.seasons
-);
   
   const tvData =
     await tvResponse.json();
 
+   console.log(
+    tvData.seasons
+  );
+  
   console.log(
     "SEASONS:",
     tvData.number_of_seasons
