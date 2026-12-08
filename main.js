@@ -117,8 +117,9 @@ function buildManifestCatalogs() {
               `${category}-${entry.name}`,
 
             name:
-              entry.displayName || entry.name
-
+              entry.displayName ||
+              entry.name
+            
           });
 
         }
@@ -399,6 +400,10 @@ res.json({
     "series"
   ],
 
+ behaviorHints: {
+  configurable: true
+}
+
 catalogs: GENERATED_CATALOGS
 
 
@@ -627,6 +632,15 @@ app.get(
 
           description:
             meta.overview,
+
+          genres:
+            meta.genre_ids || [],
+
+          rating:
+            meta.vote_average || null,
+        
+          popularity:
+            meta.popularity || null,
 
           poster:
             getPoster(imdbId),
