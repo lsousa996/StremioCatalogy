@@ -203,6 +203,9 @@ function saveToCache(
 
 }
 
+const CATALOG_CACHE_TTL =
+  1000 * 60 * 60 * 24; // 24h
+
 function readCatalogCache(
   cacheKey
 ) {
@@ -232,11 +235,8 @@ function readCatalogCache(
     Date.now() -
     stats.mtimeMs;
 
-  const ONE_DAY =
-    1000 * 60 * 60 * 24;
-
   if (
-    age > ONE_DAY
+    age > CATALOG_CACHE_TTL
   ) {
 
     return null;
