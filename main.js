@@ -356,6 +356,11 @@ async function getTMDBMeta(
     ? data.movie_results?.[0]
     : data.tv_results?.[0];
 
+  console.log(
+  "TMDB ID:",
+  result.id
+);
+  
   if (!result) {
     return null;
   }
@@ -465,11 +470,6 @@ const skip =
         );
 
       if (cached) {
-
-        console.log(
-          "CACHE HIT:",
-          cacheKey
-        );
 
         return res.json(
           cached
