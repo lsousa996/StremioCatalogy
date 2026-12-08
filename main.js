@@ -378,15 +378,6 @@ async function getTMDBMeta(
     const tvData =
       await tvResponse.json();
 
-    console.log(
-      "SEASONS:",
-      tvData.number_of_seasons
-    );
-
-    console.log(
-      "EPISODES:",
-      tvData.number_of_episodes
-    );
 
     const seasonResponse =
       await fetch(
