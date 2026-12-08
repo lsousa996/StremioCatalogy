@@ -24,6 +24,9 @@ if (
 
 const tmdbCache = new Map();
 
+const catalogMemoryCache =
+  new Map();
+
 const CACHE_DURATION =
   1000 * 60 * 60 * 24;
 
@@ -210,6 +213,18 @@ function readCatalogCache(
   cacheKey
 ) {
 
+  if (
+    catalogMemoryCache.has(
+      cacheKey
+    )
+  ) {
+
+    return catalogMemoryCache.get(
+      cacheKey
+    );
+
+  }
+
   const filePath =
     path.join(
       CACHE_DIR,
@@ -236,19 +251,28 @@ function readCatalogCache(
     stats.mtimeMs;
 
   if (
-    age > CATALOG_CACHE_TTL
+    age >
+    CATALOG_CACHE_TTL
   ) {
 
     return null;
 
   }
 
-  return JSON.parse(
-    fs.readFileSync(
-      filePath,
-      "utf8"
-    )
+  const data =
+    JSON.parse(
+      fs.readFileSync(
+        filePath,
+        "utf8"
+      )
+    );
+
+  catalogMemoryCache.set(
+    cacheKey,
+    data
   );
+
+  return data;
 
 }
 
@@ -257,6 +281,11 @@ function writeCatalogCache(
   data
 ) {
 
+  catalogMemoryCache.set(
+    cacheKey,
+    data
+  );
+
   const filePath =
     path.join(
       CACHE_DIR,
@@ -264,6 +293,7 @@ function writeCatalogCache(
     );
 
   fs.writeFileSync(
+
     filePath,
 
     JSON.stringify(
@@ -273,6 +303,7 @@ function writeCatalogCache(
     ),
 
     "utf8"
+
   );
 
 }
