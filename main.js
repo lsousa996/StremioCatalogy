@@ -379,6 +379,8 @@ async function getTMDBMeta(
       await tvResponse.json();
 
 
+   console.log(tvData.seasons)
+    
     const seasonResponse =
       await fetch(
         `https://api.themoviedb.org/3/tv/${result.id}/season/1?api_key=${process.env.TMDB_API_KEY}&language=pt-BR`
